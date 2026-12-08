@@ -1,0 +1,3116 @@
+[
+  {
+    "zh": "蕈菇",
+    "en": "Arbucep",
+    "category": "archgun",
+    "aliases": []
+  },
+  {
+    "zh": "送葬者",
+    "en": "Cortege",
+    "category": "archgun",
+    "aliases": []
+  },
+  {
+    "zh": "黑鸦",
+    "en": "Corvas",
+    "category": "archgun",
+    "aliases": [
+      "Corvas Prime",
+      "黑鸦 Prime"
+    ]
+  },
+  {
+    "zh": "合成燃气炮",
+    "en": "Cyngas",
+    "category": "archgun",
+    "aliases": []
+  },
+  {
+    "zh": "什长双枪",
+    "en": "Dual Decurion",
+    "category": "archgun",
+    "aliases": [
+      "Prisma Dual Decurions",
+      "棱晶·什长双枪"
+    ]
+  },
+  {
+    "zh": "巨浪",
+    "en": "Fluctus",
+    "category": "archgun",
+    "aliases": []
+  },
+  {
+    "zh": "葛拉特勒",
+    "en": "Grattler",
+    "category": "archgun",
+    "aliases": [
+      "Kuva Grattler",
+      "赤毒·葛拉特勒"
+    ]
+  },
+  {
+    "zh": "凯旋将军",
+    "en": "Imperator",
+    "category": "archgun",
+    "aliases": [
+      "Imperator Vandal",
+      "凯旋将军·破坏者"
+    ]
+  },
+  {
+    "zh": "赤毒·怒雷",
+    "en": "Kuva Ayanga",
+    "category": "archgun",
+    "aliases": []
+  },
+  {
+    "zh": "翠雀",
+    "en": "Larkspur",
+    "category": "archgun",
+    "aliases": [
+      "Larkspur Prime",
+      "翠雀 Prime"
+    ]
+  },
+  {
+    "zh": "辐光弩炮",
+    "en": "Mandonel",
+    "category": "archgun",
+    "aliases": []
+  },
+  {
+    "zh": "惩戒者",
+    "en": "Mausolon",
+    "category": "archgun",
+    "aliases": []
+  },
+  {
+    "zh": "置灵者",
+    "en": "Morgha",
+    "category": "archgun",
+    "aliases": []
+  },
+  {
+    "zh": "菲德菈",
+    "en": "Phaedra",
+    "category": "archgun",
+    "aliases": []
+  },
+  {
+    "zh": "极速电磁步枪",
+    "en": "Velocitus",
+    "category": "archgun",
+    "aliases": []
+  },
+  {
+    "zh": "捕月",
+    "en": "Catchmoon",
+    "category": "kitgun",
+    "aliases": []
+  },
+  {
+    "zh": "凝目",
+    "en": "Gaze",
+    "category": "kitgun",
+    "aliases": []
+  },
+  {
+    "zh": "响胆",
+    "en": "Rattleguts",
+    "category": "kitgun",
+    "aliases": []
+  },
+  {
+    "zh": "孢射",
+    "en": "Sporelacer",
+    "category": "kitgun",
+    "aliases": []
+  },
+  {
+    "zh": "墓指",
+    "en": "Tombfinger",
+    "category": "kitgun",
+    "aliases": []
+  },
+  {
+    "zh": "虫置",
+    "en": "Vermisplicer",
+    "category": "kitgun",
+    "aliases": []
+  },
+  {
+    "zh": "认知 & 冲击",
+    "en": "Ack & Brunt",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "阿卡腾",
+    "en": "Akaten",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "天薙刀",
+    "en": "Amanata",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "双头蛇",
+    "en": "Amphis",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "夺魂死神",
+    "en": "Anku",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "甲龙双拳",
+    "en": "Ankyros",
+    "category": "melee",
+    "aliases": [
+      "Ankyros Prime",
+      "甲龙双拳 Prime"
+    ]
+  },
+  {
+    "zh": "弧电振子锤",
+    "en": "Arca Titron",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "星舟 & 帆",
+    "en": "Argo & Vel",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "疆南星刺",
+    "en": "Arum Spinosa",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "阿特拉克斯",
+    "en": "Atterax",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "溶灵尊",
+    "en": "Azothane",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "巴托腾",
+    "en": "Batoten",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "玻之武杖",
+    "en": "Bo",
+    "category": "melee",
+    "aliases": [
+      "Bo Prime",
+      "MK1-Bo",
+      "MK1-玻之武杖",
+      "玻之武杖 Prime"
+    ]
+  },
+  {
+    "zh": "螺钉拐刃",
+    "en": "Boltace",
+    "category": "melee",
+    "aliases": [
+      "Telos Boltace",
+      "终极·螺钉拐刃"
+    ]
+  },
+  {
+    "zh": "破损珽杖",
+    "en": "Broken Scepter",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "破碎的战争之剑",
+    "en": "Broken War",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "卡德斯",
+    "en": "Cadus",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "鹤鸵长戟",
+    "en": "Cassowar",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "灼蚀变体镰",
+    "en": "Caustacyst",
+    "category": "melee",
+    "aliases": [
+      "Coda Caustacyst",
+      "终幕·灼蚀变体镰"
+    ]
+  },
+  {
+    "zh": "陶瓷匕首",
+    "en": "Ceramic Dagger",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "裸鳃刃",
+    "en": "Cerata",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "眼镜蛇 & 鹤",
+    "en": "Cobra & Crane",
+    "category": "melee",
+    "aliases": [
+      "Cobra & Crane Prime",
+      "眼镜蛇 & 鹤 Prime"
+    ]
+  },
+  {
+    "zh": "终幕·噬轮",
+    "en": "Coda Motovore",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "闪劫",
+    "en": "Corufell",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "克洛诺斯",
+    "en": "Cronus",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "达克拉 Prime",
+    "en": "Dakra Prime",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "暗黑匕首",
+    "en": "Dark Dagger",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "暗黑分合剑",
+    "en": "Dark Split-Sword",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "暗黑长剑",
+    "en": "Dark Sword",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "分离",
+    "en": "Deconstructor",
+    "category": "melee",
+    "aliases": [
+      "Deconstructor Prime",
+      "分离 Prime"
+    ]
+  },
+  {
+    "zh": "技巧之剑",
+    "en": "Destreza",
+    "category": "melee",
+    "aliases": [
+      "Destreza Prime",
+      "技巧之剑 Prime"
+    ]
+  },
+  {
+    "zh": "Dex 达克拉双剑",
+    "en": "Dex Dakra",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "怒斩",
+    "en": "Dorrclave",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "龙之侍刃",
+    "en": "Dragon Nikana",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "斩肉双刀",
+    "en": "Dual Cleavers",
+    "category": "melee",
+    "aliases": [
+      "Prisma Dual Cleavers",
+      "棱晶·斩肉双刀"
+    ]
+  },
+  {
+    "zh": "苍穹双剑",
+    "en": "Dual Ether",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "烈焰双剑",
+    "en": "Dual Heat Swords",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "恶脓双斧",
+    "en": "Dual Ichor",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "双短柄战镰",
+    "en": "Dual Kamas",
+    "category": "melee",
+    "aliases": [
+      "Dual Kamas Prime",
+      "双短柄战镰 Prime"
+    ]
+  },
+  {
+    "zh": "凯瑞斯双刀",
+    "en": "Dual Keres",
+    "category": "melee",
+    "aliases": [
+      "Dual Keres Prime",
+      "凯瑞斯双刀 Prime"
+    ]
+  },
+  {
+    "zh": "锋月双斧",
+    "en": "Dual Raza",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "空刃双刀",
+    "en": "Dual Skana",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "双子恶行",
+    "en": "Dual Viciss",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "佐伦双斧",
+    "en": "Dual Zoren",
+    "category": "melee",
+    "aliases": [
+      "Dual Zoren Prime",
+      "佐伦双斧 Prime"
+    ]
+  },
+  {
+    "zh": "雷石祭",
+    "en": "Edun",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "映声战锤",
+    "en": "Ekhein",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "三叶坚韧",
+    "en": "Endura",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "苍穹匕首",
+    "en": "Ether Daggers",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "苍穹死神",
+    "en": "Ether Reaper",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "苍穹之剑",
+    "en": "Ether Sword",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "猎鹰轮",
+    "en": "Falcor",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "狼牙",
+    "en": "Fang",
+    "category": "melee",
+    "aliases": [
+      "Fang Prime",
+      "狼牙 Prime"
+    ]
+  },
+  {
+    "zh": "重击巨锤",
+    "en": "Fragor",
+    "category": "melee",
+    "aliases": [
+      "Fragor Prime",
+      "重击巨锤 Prime"
+    ]
+  },
+  {
+    "zh": "弗拉克斯",
+    "en": "Furax",
+    "category": "melee",
+    "aliases": [
+      "Furax Wraith",
+      "MK1-Furax",
+      "MK1-弗拉克斯",
+      "弗拉克斯·亡魂"
+    ]
+  },
+  {
+    "zh": "加拉亚 Prime",
+    "en": "Galariak Prime",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "迦伦提恩",
+    "en": "Galatine",
+    "category": "melee",
+    "aliases": [
+      "Galatine Prime",
+      "迦伦提恩 Prime"
+    ]
+  },
+  {
+    "zh": "电流刺索",
+    "en": "Galvacord",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "加扎勒反曲刀",
+    "en": "Gazal Machete",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "尸鬼电锯",
+    "en": "Ghoulsaw",
+    "category": "melee",
+    "aliases": [
+      "Kuva Ghoulsaw",
+      "赤毒·尸鬼电锯"
+    ]
+  },
+  {
+    "zh": "战刃",
+    "en": "Glaive",
+    "category": "melee",
+    "aliases": [
+      "Glaive Prime",
+      "战刃 Prime"
+    ]
+  },
+  {
+    "zh": "格拉姆",
+    "en": "Gram",
+    "category": "melee",
+    "aliases": [
+      "Gram Prime",
+      "格拉姆 Prime"
+    ]
+  },
+  {
+    "zh": "关刀",
+    "en": "Guandao",
+    "category": "melee",
+    "aliases": [
+      "Guandao Prime",
+      "关刀 Prime"
+    ]
+  },
+  {
+    "zh": "军扇",
+    "en": "Gunsen",
+    "category": "melee",
+    "aliases": [
+      "Gunsen Prime",
+      "军扇 Prime"
+    ]
+  },
+  {
+    "zh": "哈利卡",
+    "en": "Halikar",
+    "category": "melee",
+    "aliases": [
+      "Halikar Wraith",
+      "哈利卡·亡魂"
+    ]
+  },
+  {
+    "zh": "和谐",
+    "en": "Harmony",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "憎恨",
+    "en": "Hate",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "烈焰匕首",
+    "en": "Heat Dagger",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "烈焰长剑",
+    "en": "Heat Sword",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "赫利俄光锤",
+    "en": "Heliocor",
+    "category": "melee",
+    "aliases": [
+      "Synoid Heliocor",
+      "枢议·赫利俄光锤"
+    ]
+  },
+  {
+    "zh": "暮斩",
+    "en": "Hespar",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "蚂蟥",
+    "en": "Hirudo",
+    "category": "melee",
+    "aliases": [
+      "Coda Hirudo",
+      "终幕·蚂蟥"
+    ]
+  },
+  {
+    "zh": "清刚",
+    "en": "Innodem",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "喷射战锤",
+    "en": "Jat Kittag",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "喷射锁镰",
+    "en": "Jat Kusar",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "蛇颚刀",
+    "en": "Jaw Sword",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "短柄战镰",
+    "en": "Kama",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "凯洛斯特",
+    "en": "Karyst",
+    "category": "melee",
+    "aliases": [
+      "Karyst Prime",
+      "凯洛斯特 Prime"
+    ]
+  },
+  {
+    "zh": "卡提努之爪",
+    "en": "Keratinos",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "怯薛",
+    "en": "Kesheg",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "红隼",
+    "en": "Kestrel",
+    "category": "melee",
+    "aliases": [
+      "Kestrel Prime",
+      "红隼 Prime"
+    ]
+  },
+  {
+    "zh": "科加基",
+    "en": "Kogake",
+    "category": "melee",
+    "aliases": [
+      "Kogake Prime",
+      "科加基 Prime"
+    ]
+  },
+  {
+    "zh": "库鲁多",
+    "en": "Korrudo",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "雷霆暴君",
+    "en": "Korumm",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "直镐",
+    "en": "Kreska",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "克鲁古尔",
+    "en": "Krohkur",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "皇家拐刃",
+    "en": "Kronen",
+    "category": "melee",
+    "aliases": [
+      "Kronen Prime",
+      "皇家拐刃 Prime"
+    ]
+  },
+  {
+    "zh": "赤毒·希尔德",
+    "en": "Kuva Shildeg",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "悲痛之刃",
+    "en": "Lacera",
+    "category": "melee",
+    "aliases": [
+      "Ceti Lacera",
+      "天仓·悲痛之刃"
+    ]
+  },
+  {
+    "zh": "莱斯腾",
+    "en": "Lacerten",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "勒克塔",
+    "en": "Lecta",
+    "category": "melee",
+    "aliases": [
+      "Secura Lecta",
+      "保障·勒克塔"
+    ]
+  },
+  {
+    "zh": "病变",
+    "en": "Lesion",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "马谢特砍刀",
+    "en": "Machete",
+    "category": "melee",
+    "aliases": [
+      "Machete Wraith",
+      "Prisma Machete",
+      "棱晶·马谢特砍刀",
+      "马谢特砍刀·亡魂"
+    ]
+  },
+  {
+    "zh": "执法者",
+    "en": "Magistar",
+    "category": "melee",
+    "aliases": [
+      "Sancti Magistar",
+      "圣洁·执法者"
+    ]
+  },
+  {
+    "zh": "咀嚼金杖",
+    "en": "Masseter",
+    "category": "melee",
+    "aliases": [
+      "Masseter Prime",
+      "咀嚼金杖 Prime"
+    ]
+  },
+  {
+    "zh": "牡狮神",
+    "en": "Mios",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "米尔",
+    "en": "Mire",
+    "category": "melee",
+    "aliases": [
+      "Coda Mire",
+      "终幕·米尔"
+    ]
+  },
+  {
+    "zh": "海波斯库拉对剑",
+    "en": "Nami Skyla",
+    "category": "melee",
+    "aliases": [
+      "Nami Skyla Prime",
+      "海波斯库拉对剑 Prime"
+    ]
+  },
+  {
+    "zh": "海波单剑",
+    "en": "Nami Solo",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "赤炎流星",
+    "en": "Nepheri",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "侍刃",
+    "en": "Nikana",
+    "category": "melee",
+    "aliases": [
+      "Dex Nikana",
+      "Dex 侍刃",
+      "Nikana Prime",
+      "侍刃 Prime"
+    ]
+  },
+  {
+    "zh": "降灵追猎者",
+    "en": "Ninkondi",
+    "category": "melee",
+    "aliases": [
+      "Ninkondi Prime",
+      "降灵追猎者 Prime"
+    ]
+  },
+  {
+    "zh": "奥比克斯",
+    "en": "Obex",
+    "category": "melee",
+    "aliases": [
+      "Prisma Obex",
+      "棱晶·奥比克斯"
+    ]
+  },
+  {
+    "zh": "欧玛",
+    "en": "Ohma",
+    "category": "melee",
+    "aliases": [
+      "Prisma Ohma",
+      "棱晶·欧玛"
+    ]
+  },
+  {
+    "zh": "翁",
+    "en": "Okina",
+    "category": "melee",
+    "aliases": [
+      "Okina Prime",
+      "翁 Prime"
+    ]
+  },
+  {
+    "zh": "欧特鲁斯",
+    "en": "Orthos",
+    "category": "melee",
+    "aliases": [
+      "Orthos Prime",
+      "欧特鲁斯 Prime"
+    ]
+  },
+  {
+    "zh": "灵枢",
+    "en": "Orvius",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "鲮鲤剑",
+    "en": "Pangolin Sword",
+    "category": "melee",
+    "aliases": [
+      "Pangolin Prime",
+      "鲮鲤剑 Prime"
+    ]
+  },
+  {
+    "zh": "心智之殁",
+    "en": "Paracesis",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "病囊飞刃",
+    "en": "Pathocyst",
+    "category": "melee",
+    "aliases": [
+      "Coda Pathocyst",
+      "终幕·病囊飞刃"
+    ]
+  },
+  {
+    "zh": "尖幡",
+    "en": "Pennant",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "等离子长剑",
+    "en": "Plasma Sword",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "双雄",
+    "en": "Praedos",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "骄傲",
+    "en": "Pride",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "普罗沃",
+    "en": "Prova",
+    "category": "melee",
+    "aliases": [
+      "Prova Vandal",
+      "普罗沃·破坏者"
+    ]
+  },
+  {
+    "zh": "感染连枷",
+    "en": "Pulmonars",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "毒囊骨茧",
+    "en": "Pupacyst",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "威震武扇",
+    "en": "Quassus",
+    "category": "melee",
+    "aliases": [
+      "Quassus Prime",
+      "威震武扇 Prime"
+    ]
+  },
+  {
+    "zh": "绯红·暗黑匕首",
+    "en": "Rakta Dark Dagger",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "收割者 Prime",
+    "en": "Reaper Prime",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "救赎者",
+    "en": "Redeemer",
+    "category": "melee",
+    "aliases": [
+      "Redeemer Prime",
+      "救赎者 Prime"
+    ]
+  },
+  {
+    "zh": "锐卡斯",
+    "en": "Ripkas",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "电匕怪杰",
+    "en": "Rumblejack",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "古声",
+    "en": "Ruvox",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "三宝聚",
+    "en": "Sampotes",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "沙罗之牙",
+    "en": "Sarofang",
+    "category": "melee",
+    "aliases": [
+      "Sarofang Prime",
+      "沙罗之牙 Prime"
+    ]
+  },
+  {
+    "zh": "蛇刃",
+    "en": "Sarpa",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "分裂斩斧",
+    "en": "Scindo",
+    "category": "melee",
+    "aliases": [
+      "Scindo Prime",
+      "分裂斩斧 Prime"
+    ]
+  },
+  {
+    "zh": "脊椎节鞭",
+    "en": "Scoliac",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "电能斩锯",
+    "en": "Serro",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "双节尺棍",
+    "en": "Shaku",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "希芙",
+    "en": "Sheev",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "西伯利亚冰锤",
+    "en": "Sibear",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "西格玛 & 南极座",
+    "en": "Sigma & Octantis",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "席瓦 & 神盾",
+    "en": "Silva & Aegis",
+    "category": "melee",
+    "aliases": [
+      "Silva & Aegis Prime",
+      "席瓦 & 神盾 Prime"
+    ]
+  },
+  {
+    "zh": "空刃",
+    "en": "Skana",
+    "category": "melee",
+    "aliases": [
+      "Prisma Skana",
+      "Skana Prime",
+      "棱晶·空刃",
+      "空刃 Prime"
+    ]
+  },
+  {
+    "zh": "影生",
+    "en": "Skiajati",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "屠煞",
+    "en": "Slaytra",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "丝蛛皇",
+    "en": "Spinnerex",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "诡计之刃",
+    "en": "Stropha",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "赤阳 & 幽月",
+    "en": "Sun & Moon",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "业珀",
+    "en": "Syam",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "恶龙",
+    "en": "Sydon",
+    "category": "melee",
+    "aliases": [
+      "Vaykor Sydon",
+      "勇气·恶龙"
+    ]
+  },
+  {
+    "zh": "塔克 & 卢格",
+    "en": "Tak & Lug",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "龙辰",
+    "en": "Tatsu",
+    "category": "melee",
+    "aliases": [
+      "Tatsu Prime",
+      "龙辰 Prime"
+    ]
+  },
+  {
+    "zh": "铁钩手甲",
+    "en": "Tekko",
+    "category": "melee",
+    "aliases": [
+      "Tekko Prime",
+      "铁钩手甲 Prime"
+    ]
+  },
+  {
+    "zh": "信条·集议",
+    "en": "Tenet Agendus",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "信条·枢密",
+    "en": "Tenet Exec",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "信条·格里高利",
+    "en": "Tenet Grigori",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "信条·莉薇娅",
+    "en": "Tenet Livia",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "大力士",
+    "en": "Thalys",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "提佩多",
+    "en": "Tipedo",
+    "category": "melee",
+    "aliases": [
+      "Tipedo Prime",
+      "提佩多 Prime"
+    ]
+  },
+  {
+    "zh": "蜻蛉薙",
+    "en": "Tonbo",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "通卡拐刃",
+    "en": "Tonkkatt",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "双子巴萨克",
+    "en": "Twin Basolk",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "双子克鲁古尔",
+    "en": "Twin Krohkur",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "瓦斯提枪刃",
+    "en": "Vastilok",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "脉纹",
+    "en": "Venato",
+    "category": "melee",
+    "aliases": [
+      "Venato Prime",
+      "脉纹 Prime"
+    ]
+  },
+  {
+    "zh": "凯旋之爪",
+    "en": "Venka",
+    "category": "melee",
+    "aliases": [
+      "Venka Prime",
+      "凯旋之爪 Prime"
+    ]
+  },
+  {
+    "zh": "蝰首骨妖",
+    "en": "Verdilac",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "真月武扇",
+    "en": "Vericres",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "制胜者（近战）",
+    "en": "Vinquibus (Melee)",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "金璃剑",
+    "en": "Vitrica",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "创伤",
+    "en": "Volnus",
+    "category": "melee",
+    "aliases": [
+      "Volnus Prime",
+      "创伤 Prime"
+    ]
+  },
+  {
+    "zh": "战争之剑",
+    "en": "War",
+    "category": "melee",
+    "aliases": [
+      "War Prime",
+      "战争之剑 Prime"
+    ]
+  },
+  {
+    "zh": "恶狼战锤",
+    "en": "Wolf Sledge",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "愤怒",
+    "en": "Wrath",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "驱魔之刃",
+    "en": "Xoris",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "天顶之星",
+    "en": "Zenistar",
+    "category": "melee",
+    "aliases": []
+  },
+  {
+    "zh": "阿克里德",
+    "en": "Acrid",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "骇敌榴弹",
+    "en": "Aegrit",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "盗贼双枪",
+    "en": "Afuris",
+    "category": "pistol",
+    "aliases": [
+      "Afuris Prime",
+      "Dex Furis",
+      "Dex 盗贼双枪",
+      "盗贼双枪 Prime"
+    ]
+  },
+  {
+    "zh": "阿利乌双枪",
+    "en": "Akarius",
+    "category": "pistol",
+    "aliases": [
+      "Akarius Prime",
+      "阿利乌双枪 Prime"
+    ]
+  },
+  {
+    "zh": "螺钉双枪",
+    "en": "Akbolto",
+    "category": "pistol",
+    "aliases": [
+      "Akbolto Prime",
+      "Telos Akbolto",
+      "终极·螺钉双枪",
+      "螺钉双枪 Prime"
+    ]
+  },
+  {
+    "zh": "野马双枪",
+    "en": "Akbronco",
+    "category": "pistol",
+    "aliases": [
+      "Akbronco Prime",
+      "野马双枪 Prime"
+    ]
+  },
+  {
+    "zh": "觉醒双枪",
+    "en": "Akjagara",
+    "category": "pistol",
+    "aliases": [
+      "Akjagara Prime",
+      "觉醒双枪 Prime"
+    ]
+  },
+  {
+    "zh": "拉托双枪",
+    "en": "Aklato",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "雷克斯双枪",
+    "en": "Aklex",
+    "category": "pistol",
+    "aliases": [
+      "Aklex Prime",
+      "雷克斯双枪 Prime"
+    ]
+  },
+  {
+    "zh": "麦格努斯双枪",
+    "en": "Akmagnus",
+    "category": "pistol",
+    "aliases": [
+      "Akmagnus Prime",
+      "麦格努斯双枪 Prime"
+    ]
+  },
+  {
+    "zh": "轻灵月神双枪",
+    "en": "Aksomati",
+    "category": "pistol",
+    "aliases": [
+      "Aksomati Prime",
+      "轻灵月神双枪 Prime"
+    ]
+  },
+  {
+    "zh": "史提托双枪",
+    "en": "Akstiletto",
+    "category": "pistol",
+    "aliases": [
+      "Akstiletto Prime",
+      "史提托双枪 Prime"
+    ]
+  },
+  {
+    "zh": "瓦斯托双枪",
+    "en": "Akvasto",
+    "category": "pistol",
+    "aliases": [
+      "Akvasto Prime",
+      "瓦斯托双枪 Prime"
+    ]
+  },
+  {
+    "zh": "荒谬双枪",
+    "en": "Akzani",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "安格斯壮",
+    "en": "Angstrum",
+    "category": "pistol",
+    "aliases": [
+      "Prisma Angstrum",
+      "棱晶·安格斯壮"
+    ]
+  },
+  {
+    "zh": "弧电探知者",
+    "en": "Arca Scisco",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "阿索代",
+    "en": "Athodai",
+    "category": "pistol",
+    "aliases": [
+      "Athodai Prime",
+      "阿索代 Prime"
+    ]
+  },
+  {
+    "zh": "原子矿融炮",
+    "en": "Atomos",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "方位角",
+    "en": "Azima",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "布里斯提卡",
+    "en": "Ballistica",
+    "category": "pistol",
+    "aliases": [
+      "Ballistica Prime",
+      "Rakta Ballistica",
+      "布里斯提卡 Prime",
+      "绯红·布里斯提卡"
+    ]
+  },
+  {
+    "zh": "螺钉手枪",
+    "en": "Bolto",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "布拉克",
+    "en": "Brakk",
+    "category": "pistol",
+    "aliases": [
+      "Kuva Brakk",
+      "赤毒·布拉克"
+    ]
+  },
+  {
+    "zh": "野马",
+    "en": "Bronco",
+    "category": "pistol",
+    "aliases": [
+      "Bronco Prime",
+      "野马 Prime"
+    ]
+  },
+  {
+    "zh": "激光点发",
+    "en": "Burst Laser",
+    "category": "pistol",
+    "aliases": [
+      "Burst Laser Prime",
+      "Prisma Burst Laser",
+      "棱晶 激光点发",
+      "激光点发 Prime"
+    ]
+  },
+  {
+    "zh": "歌颂",
+    "en": "Cantare",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "雷爆信镖",
+    "en": "Castanas",
+    "category": "pistol",
+    "aliases": [
+      "Sancti Castanas",
+      "圣洁·雷爆信镖"
+    ]
+  },
+  {
+    "zh": "异化者",
+    "en": "Catabolyst",
+    "category": "pistol",
+    "aliases": [
+      "Coda Catabolyst",
+      "终幕·异化者"
+    ]
+  },
+  {
+    "zh": "锡斯特",
+    "en": "Cestra",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "氰毒",
+    "en": "Cyanex",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "循环离子枪",
+    "en": "Cycron",
+    "category": "pistol",
+    "aliases": [
+      "Tenet Cycron",
+      "信条·循环离子枪"
+    ]
+  },
+  {
+    "zh": "绝望",
+    "en": "Despair",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "德特昂",
+    "en": "Detron",
+    "category": "pistol",
+    "aliases": [
+      "Mara Detron",
+      "Tenet Detron",
+      "信条·德特昂",
+      "苦痛·德特昂"
+    ]
+  },
+  {
+    "zh": "锡斯特双枪",
+    "en": "Dual Cestra",
+    "category": "pistol",
+    "aliases": [
+      "Secura Dual Cestra",
+      "保障·锡斯特双枪"
+    ]
+  },
+  {
+    "zh": "终幕·孢蚀双枪",
+    "en": "Dual Coda Torxica",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "毒囊双枪",
+    "en": "Dual Toxocyst",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "艾弗旺-8 火星",
+    "en": "EFV-8 Mars",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "安柏勒斯",
+    "en": "Embolist",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "葬铭",
+    "en": "Epitaph",
+    "category": "pistol",
+    "aliases": [
+      "Epitaph Prime",
+      "葬铭 Prime"
+    ]
+  },
+  {
+    "zh": "悦音 Prime",
+    "en": "Euphona Prime",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "盗贼",
+    "en": "Furis",
+    "category": "pistol",
+    "aliases": [
+      "MK1-Furis",
+      "MK1-盗贼"
+    ]
+  },
+  {
+    "zh": "齐射玻刃",
+    "en": "Fusilai",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "咖玛腕甲枪",
+    "en": "Gammacor",
+    "category": "pistol",
+    "aliases": [
+      "Synoid Gammacor",
+      "枢议·咖玛腕甲枪"
+    ]
+  },
+  {
+    "zh": "魔典",
+    "en": "Grimoire",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "飞扬",
+    "en": "Hikou",
+    "category": "pistol",
+    "aliases": [
+      "Hikou Prime",
+      "飞扬 Prime"
+    ]
+  },
+  {
+    "zh": "豪猪",
+    "en": "Hystrix",
+    "category": "pistol",
+    "aliases": [
+      "Hystrix Prime",
+      "豪猪 Prime"
+    ]
+  },
+  {
+    "zh": "丧钟",
+    "en": "Knell",
+    "category": "pistol",
+    "aliases": [
+      "Knell Prime",
+      "丧钟 Prime"
+    ]
+  },
+  {
+    "zh": "寇恩霰机枪",
+    "en": "Kohmak",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "卡帕压力枪",
+    "en": "Kompressa",
+    "category": "pistol",
+    "aliases": [
+      "Kompressa Prime",
+      "卡帕压力枪 Prime"
+    ]
+  },
+  {
+    "zh": "北海巨妖",
+    "en": "Kraken",
+    "category": "pistol",
+    "aliases": [
+      "Kuva Kraken",
+      "赤毒·北海巨妖"
+    ]
+  },
+  {
+    "zh": "杀星",
+    "en": "Kulstar",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "苦无",
+    "en": "Kunai",
+    "category": "pistol",
+    "aliases": [
+      "MK1-Kunai",
+      "MK1-苦无"
+    ]
+  },
+  {
+    "zh": "赤毒·双子史度巴",
+    "en": "Kuva Twin Stubbas",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "奏凯",
+    "en": "Laetum",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "拉托",
+    "en": "Lato",
+    "category": "pistol",
+    "aliases": [
+      "Lato Prime",
+      "Lato Vandal",
+      "拉托 Prime",
+      "拉托·破坏者"
+    ]
+  },
+  {
+    "zh": "雷克斯",
+    "en": "Lex",
+    "category": "pistol",
+    "aliases": [
+      "Lex Prime",
+      "雷克斯 Prime"
+    ]
+  },
+  {
+    "zh": "麦格努斯",
+    "en": "Magnus",
+    "category": "pistol",
+    "aliases": [
+      "Magnus Prime",
+      "麦格努斯 Prime"
+    ]
+  },
+  {
+    "zh": "玛瑞火枪",
+    "en": "Marelok",
+    "category": "pistol",
+    "aliases": [
+      "Vaykor Marelok",
+      "勇气·玛瑞火枪"
+    ]
+  },
+  {
+    "zh": "努寇微波枪",
+    "en": "Nukor",
+    "category": "pistol",
+    "aliases": [
+      "Kuva Nukor",
+      "赤毒·努寇微波枪"
+    ]
+  },
+  {
+    "zh": "视使之触",
+    "en": "Ocucor",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "赘骨",
+    "en": "Onos",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "手鼓",
+    "en": "Pandero",
+    "category": "pistol",
+    "aliases": [
+      "Pandero Prime",
+      "手鼓 Prime"
+    ]
+  },
+  {
+    "zh": "漫射者",
+    "en": "Plinx",
+    "category": "pistol",
+    "aliases": [
+      "Tenet Plinx",
+      "信条·漫射者"
+    ]
+  },
+  {
+    "zh": "脓痘",
+    "en": "Pox",
+    "category": "pistol",
+    "aliases": [
+      "Coda Pox",
+      "终幕·脓痘"
+    ]
+  },
+  {
+    "zh": "食人鱼",
+    "en": "Pyrana",
+    "category": "pistol",
+    "aliases": [
+      "Pyrana Prime",
+      "食人鱼 Prime"
+    ]
+  },
+  {
+    "zh": "夸兹",
+    "en": "Quatz",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "暴乱-848",
+    "en": "Riot-848",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "杀格 Prime",
+    "en": "Sagek Prime",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "镰刃刺",
+    "en": "Scyotid",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "预言者",
+    "en": "Seer",
+    "category": "pistol",
+    "aliases": [
+      "Kuva Seer",
+      "赤毒·预言者"
+    ]
+  },
+  {
+    "zh": "追击者",
+    "en": "Sepulcrum",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "暗杀者",
+    "en": "Sicarus",
+    "category": "pistol",
+    "aliases": [
+      "Sicarus Prime",
+      "暗杀者 Prime"
+    ]
+  },
+  {
+    "zh": "超音波冲击枪",
+    "en": "Sonicor",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "光谱切割器",
+    "en": "Spectra",
+    "category": "pistol",
+    "aliases": [
+      "Spectra Vandal",
+      "光谱切割器·破坏者"
+    ]
+  },
+  {
+    "zh": "旋刃飞刀",
+    "en": "Spira",
+    "category": "pistol",
+    "aliases": [
+      "Spira Prime",
+      "旋刃飞刀 Prime"
+    ]
+  },
+  {
+    "zh": "静电能量导引枪",
+    "en": "Staticor",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "史度巴",
+    "en": "Stubba",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "史特克",
+    "en": "Stug",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "鹰爪",
+    "en": "Talons",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "信条·纵横双枪",
+    "en": "Tenet Diplos",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "信条·斯派克斯",
+    "en": "Tenet Spirex",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "双子葛拉卡达",
+    "en": "Twin Grakatas",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "双子小精灵",
+    "en": "Twin Gremlins",
+    "category": "pistol",
+    "aliases": [
+      "Prisma Twin Gremlins",
+      "棱晶·双子小精灵"
+    ]
+  },
+  {
+    "zh": "双子寇恩霰机枪",
+    "en": "Twin Kohmak",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "双子罗格",
+    "en": "Twin Rogga",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "双子蝰蛇",
+    "en": "Twin Vipers",
+    "category": "pistol",
+    "aliases": [
+      "Twin Vipers Wraith",
+      "双子蝰蛇·亡魂"
+    ]
+  },
+  {
+    "zh": "啐沫者",
+    "en": "Tysis",
+    "category": "pistol",
+    "aliases": [
+      "Coda Tysis",
+      "终幕·啐沫者"
+    ]
+  },
+  {
+    "zh": "瓦斯托",
+    "en": "Vasto",
+    "category": "pistol",
+    "aliases": [
+      "Vasto Prime",
+      "瓦斯托 Prime"
+    ]
+  },
+  {
+    "zh": "逐电",
+    "en": "Velox",
+    "category": "pistol",
+    "aliases": [
+      "Velox Prime",
+      "逐电 Prime"
+    ]
+  },
+  {
+    "zh": "夜语者 77",
+    "en": "Vesper 77",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "蝰蛇",
+    "en": "Viper",
+    "category": "pistol",
+    "aliases": [
+      "Viper Wraith",
+      "蝰蛇·亡魂"
+    ]
+  },
+  {
+    "zh": "毒芽",
+    "en": "Zakti",
+    "category": "pistol",
+    "aliases": [
+      "Zakti Prime",
+      "毒芽 Prime"
+    ]
+  },
+  {
+    "zh": "席尔火枪",
+    "en": "Zylok",
+    "category": "pistol",
+    "aliases": [
+      "Zylok Prime",
+      "席尔火枪 Prime"
+    ]
+  },
+  {
+    "zh": "邪莫斯",
+    "en": "Zymos",
+    "category": "pistol",
+    "aliases": []
+  },
+  {
+    "zh": "AX-52",
+    "en": "AX-52",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "迅发电浆炮",
+    "en": "Acceltra",
+    "category": "rifle",
+    "aliases": [
+      "Acceltra Prime",
+      "迅发电浆炮 Prime"
+    ]
+  },
+  {
+    "zh": "风鸣",
+    "en": "Aeolak",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "圣英",
+    "en": "Afentis",
+    "category": "rifle",
+    "aliases": [
+      "Afentis Prime",
+      "圣英 Prime"
+    ]
+  },
+  {
+    "zh": "电幻步枪",
+    "en": "Alternox",
+    "category": "rifle",
+    "aliases": [
+      "Alternox Prime",
+      "电幻步枪 Prime"
+    ]
+  },
+  {
+    "zh": "使节",
+    "en": "Ambassador",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "安培克斯",
+    "en": "Amprex",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "氩格纳克",
+    "en": "Argonak",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "阿塔克斯",
+    "en": "Artax",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "阿提卡",
+    "en": "Attica",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "巴什穆",
+    "en": "Basmu",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "武使之力",
+    "en": "Battacor",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "苍鹰",
+    "en": "Baza",
+    "category": "rifle",
+    "aliases": [
+      "Baza Prime",
+      "苍鹰 Prime"
+    ]
+  },
+  {
+    "zh": "螺钉步枪",
+    "en": "Boltor",
+    "category": "rifle",
+    "aliases": [
+      "Boltor Prime",
+      "Telos Boltor",
+      "终极·螺钉步枪",
+      "螺钉步枪 Prime"
+    ]
+  },
+  {
+    "zh": "布莱顿",
+    "en": "Braton",
+    "category": "rifle",
+    "aliases": [
+      "Braton Prime",
+      "Braton Vandal",
+      "MK1-Braton",
+      "MK1-布莱顿",
+      "布莱顿 Prime",
+      "布莱顿·破坏者"
+    ]
+  },
+  {
+    "zh": "伯斯顿",
+    "en": "Burston",
+    "category": "rifle",
+    "aliases": [
+      "Burston Prime",
+      "伯斯顿 Prime"
+    ]
+  },
+  {
+    "zh": "巴兹火枪",
+    "en": "Buzlok",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "西诺斯",
+    "en": "Cernos",
+    "category": "rifle",
+    "aliases": [
+      "Cernos Prime",
+      "Rakta Cernos",
+      "绯红·西诺斯",
+      "西诺斯 Prime"
+    ]
+  },
+  {
+    "zh": "遂心",
+    "en": "Cinta",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "急冻喷枪",
+    "en": "Cryotra",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "大久和弓",
+    "en": "Daikyu",
+    "category": "rifle",
+    "aliases": [
+      "Daikyu Prime",
+      "大久和弓 Prime"
+    ]
+  },
+  {
+    "zh": "德拉",
+    "en": "Dera",
+    "category": "rifle",
+    "aliases": [
+      "Dera Vandal",
+      "德拉·破坏者"
+    ]
+  },
+  {
+    "zh": "死亡机枪",
+    "en": "Deth Machine Rifle",
+    "category": "rifle",
+    "aliases": [
+      "Deth Machine Rifle Prime",
+      "死亡机枪 Prime"
+    ]
+  },
+  {
+    "zh": "恐惧",
+    "en": "Dread",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "艾弗旺-5 木星",
+    "en": "EFV-5 Jupiter",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "绘墨",
+    "en": "Enkaus",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "晚祷",
+    "en": "Evensong",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "铁晶磁轨炮",
+    "en": "Ferrox",
+    "category": "rifle",
+    "aliases": [
+      "Tenet Ferrox",
+      "信条·铁晶磁轨炮"
+    ]
+  },
+  {
+    "zh": "通量步枪",
+    "en": "Flux Rifle",
+    "category": "rifle",
+    "aliases": [
+      "Tenet Flux Rifle",
+      "信条·通量步枪"
+    ]
+  },
+  {
+    "zh": "雷霆",
+    "en": "Fulmin",
+    "category": "rifle",
+    "aliases": [
+      "Fulmin Prime",
+      "雷霆 Prime"
+    ]
+  },
+  {
+    "zh": "冷冻光束步枪",
+    "en": "Glaxion",
+    "category": "rifle",
+    "aliases": [
+      "Glaxion Vandal",
+      "Tenet Glaxion",
+      "信条·冷冻光束步枪",
+      "冷冻光束步枪·破坏者"
+    ]
+  },
+  {
+    "zh": "蛇发女妖",
+    "en": "Gorgon",
+    "category": "rifle",
+    "aliases": [
+      "Gorgon Wraith",
+      "Prisma Gorgon",
+      "棱晶·蛇发女妖",
+      "蛇发女妖·亡魂"
+    ]
+  },
+  {
+    "zh": "骨葬 Prime",
+    "en": "Gotva Prime",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "葛拉卡达",
+    "en": "Grakata",
+    "category": "rifle",
+    "aliases": [
+      "Prisma Grakata",
+      "棱晶·葛拉卡达"
+    ]
+  },
+  {
+    "zh": "葛恩火枪",
+    "en": "Grinlok",
+    "category": "rifle",
+    "aliases": [
+      "Prisma Grinlok",
+      "棱晶·葛恩火枪"
+    ]
+  },
+  {
+    "zh": "哈尔武",
+    "en": "Haalvu",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "哈帕克",
+    "en": "Harpak",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "赫尔斯壮",
+    "en": "Helstrum",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "血肢",
+    "en": "Hema",
+    "category": "rifle",
+    "aliases": [
+      "Coda Hema",
+      "终幕·血肢"
+    ]
+  },
+  {
+    "zh": "晴日伞",
+    "en": "Higasa",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "雌鹿",
+    "en": "Hind",
+    "category": "rifle",
+    "aliases": [
+      "Kuva Hind",
+      "赤毒·雌鹿"
+    ]
+  },
+  {
+    "zh": "伊格尼斯",
+    "en": "Ignis",
+    "category": "rifle",
+    "aliases": [
+      "Ignis Wraith",
+      "伊格尼斯·亡魂"
+    ]
+  },
+  {
+    "zh": "燃焰标枪",
+    "en": "Javlok",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "卡拉克",
+    "en": "Karak",
+    "category": "rifle",
+    "aliases": [
+      "Karak Wraith",
+      "Kuva Karak",
+      "卡拉克·亡魂",
+      "赤毒·卡拉克"
+    ]
+  },
+  {
+    "zh": "猛毒",
+    "en": "Komorex",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "赤毒·布拉玛",
+    "en": "Kuva Bramma",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "赤毒·邪眼",
+    "en": "Kuva Chakkhurr",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "兰卡",
+    "en": "Lanka",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "激光步枪",
+    "en": "Laser Rifle",
+    "category": "rifle",
+    "aliases": [
+      "Prime Laser Rifle",
+      "激光步枪 Prime"
+    ]
+  },
+  {
+    "zh": "拉特昂",
+    "en": "Latron",
+    "category": "rifle",
+    "aliases": [
+      "Latron Prime",
+      "Latron Wraith",
+      "拉特昂 Prime",
+      "拉特昂·亡魂"
+    ]
+  },
+  {
+    "zh": "楞次弓",
+    "en": "Lenz",
+    "category": "rifle",
+    "aliases": [
+      "Prisma Lenz",
+      "棱晶·楞次弓"
+    ]
+  },
+  {
+    "zh": "米特尔",
+    "en": "Miter",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "多连穿甲枪",
+    "en": "Multron",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "异融西诺斯",
+    "en": "Mutalist Cernos",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "异融量子枪",
+    "en": "Mutalist Quanta",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "噬蛇弩",
+    "en": "Nagantaka",
+    "category": "rifle",
+    "aliases": [
+      "Nagantaka Prime",
+      "噬蛇弩 Prime"
+    ]
+  },
+  {
+    "zh": "太始弓",
+    "en": "Nataruk",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "食人女魔",
+    "en": "Ogris",
+    "category": "rifle",
+    "aliases": [
+      "Kuva Ogris",
+      "赤毒·食人女魔"
+    ]
+  },
+  {
+    "zh": "奥堤克光子枪",
+    "en": "Opticor",
+    "category": "rifle",
+    "aliases": [
+      "Opticor Vandal",
+      "奥堤克光子枪·破坏者"
+    ]
+  },
+  {
+    "zh": "猎豹",
+    "en": "Panthera",
+    "category": "rifle",
+    "aliases": [
+      "Panthera Prime",
+      "猎豹 Prime"
+    ]
+  },
+  {
+    "zh": "附肢寄生者",
+    "en": "Paracyst",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "帕里斯",
+    "en": "Paris",
+    "category": "rifle",
+    "aliases": [
+      "MK1-Paris",
+      "MK1-帕里斯",
+      "Paris Prime",
+      "帕里斯 Prime"
+    ]
+  },
+  {
+    "zh": "潘塔",
+    "en": "Penta",
+    "category": "rifle",
+    "aliases": [
+      "Carmine Penta",
+      "Secura Penta",
+      "保障·潘塔",
+      "嫣红·潘塔"
+    ]
+  },
+  {
+    "zh": "月面狂风",
+    "en": "Perigale",
+    "category": "rifle",
+    "aliases": [
+      "Perigale Prime",
+      "月面狂风 Prime"
+    ]
+  },
+  {
+    "zh": "凤殁",
+    "en": "Phenmor",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "刺吸西诺斯",
+    "en": "Proboscis Cernos",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "净化者 1",
+    "en": "Purgator 1",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "量子切割器",
+    "en": "Quanta",
+    "category": "rifle",
+    "aliases": [
+      "Quanta Vandal",
+      "Tenet Quanta",
+      "信条·量子切割器",
+      "量子切割器·破坏者"
+    ]
+  },
+  {
+    "zh": "夸塔克",
+    "en": "Quartakk",
+    "category": "rifle",
+    "aliases": [
+      "Kuva Quartakk",
+      "赤毒·夸塔克"
+    ]
+  },
+  {
+    "zh": "压制者",
+    "en": "Quellor",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "侦察者",
+    "en": "Reconifex",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "绝路",
+    "en": "Rubico",
+    "category": "rifle",
+    "aliases": [
+      "Rubico Prime",
+      "绝路 Prime"
+    ]
+  },
+  {
+    "zh": "祸根",
+    "en": "Scourge",
+    "category": "rifle",
+    "aliases": [
+      "Scourge Prime",
+      "祸根 Prime"
+    ]
+  },
+  {
+    "zh": "舍杜",
+    "en": "Shedu",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "重力奇点拟成枪",
+    "en": "Simulor",
+    "category": "rifle",
+    "aliases": [
+      "Synoid Simulor",
+      "枢议·重力奇点拟成枪"
+    ]
+  },
+  {
+    "zh": "狙击特昂",
+    "en": "Snipetron",
+    "category": "rifle",
+    "aliases": [
+      "Snipetron Vandal",
+      "狙击特昂·破坏者"
+    ]
+  },
+  {
+    "zh": "月神",
+    "en": "Soma",
+    "category": "rifle",
+    "aliases": [
+      "Soma Prime",
+      "月神 Prime"
+    ]
+  },
+  {
+    "zh": "孢丝感染枪",
+    "en": "Sporothrix",
+    "category": "rifle",
+    "aliases": [
+      "Coda Sporothrix",
+      "终幕·孢丝感染枪"
+    ]
+  },
+  {
+    "zh": "钢刃步枪",
+    "en": "Stahlta",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "毒刺",
+    "en": "Stinger",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "斯特拉迪瓦",
+    "en": "Stradavar",
+    "category": "rifle",
+    "aliases": [
+      "Stradavar Prime",
+      "斯特拉迪瓦 Prime"
+    ]
+  },
+  {
+    "zh": "苏普拉",
+    "en": "Supra",
+    "category": "rifle",
+    "aliases": [
+      "Supra Vandal",
+      "苏普拉·破坏者"
+    ]
+  },
+  {
+    "zh": "席芭莉丝",
+    "en": "Sybaris",
+    "category": "rifle",
+    "aliases": [
+      "Dex Sybaris",
+      "Dex 席芭莉丝",
+      "Sybaris Prime",
+      "席芭莉丝 Prime"
+    ]
+  },
+  {
+    "zh": "突触生化枪",
+    "en": "Synapse",
+    "category": "rifle",
+    "aliases": [
+      "Coda Synapse",
+      "终幕·突触生化枪"
+    ]
+  },
+  {
+    "zh": "泰瑟步枪",
+    "en": "Tazicor",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "信条·典客",
+    "en": "Tenet Envoy",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "双簧管",
+    "en": "Tenora",
+    "category": "rifle",
+    "aliases": [
+      "Tenora Prime",
+      "双簧管 Prime"
+    ]
+  },
+  {
+    "zh": "特拉",
+    "en": "Tetra",
+    "category": "rifle",
+    "aliases": [
+      "Prisma Tetra",
+      "Tenet Tetra",
+      "信条·特拉",
+      "棱晶·特拉"
+    ]
+  },
+  {
+    "zh": "棘背",
+    "en": "Thornbak",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "狂鲨",
+    "en": "Tiberon",
+    "category": "rifle",
+    "aliases": [
+      "Tiberon Prime",
+      "狂鲨 Prime"
+    ]
+  },
+  {
+    "zh": "征服榴炮",
+    "en": "Tonkor",
+    "category": "rifle",
+    "aliases": [
+      "Kuva Tonkor",
+      "赤毒·征服榴炮"
+    ]
+  },
+  {
+    "zh": "托里德",
+    "en": "Torid",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "灭杀者",
+    "en": "Trumna",
+    "category": "rifle",
+    "aliases": [
+      "Trumna Prime",
+      "灭杀者 Prime"
+    ]
+  },
+  {
+    "zh": "瓦德雅 Prime",
+    "en": "Vadarya Prime",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "守望者",
+    "en": "Vectis",
+    "category": "rifle",
+    "aliases": [
+      "Vectis Prime",
+      "守望者 Prime"
+    ]
+  },
+  {
+    "zh": "草原猎手",
+    "en": "Veldt",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "冰凇",
+    "en": "Verglas",
+    "category": "rifle",
+    "aliases": [
+      "Verglas Prime",
+      "冰凇 Prime"
+    ]
+  },
+  {
+    "zh": "制胜者",
+    "en": "Vinquibus",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "金工火舌",
+    "en": "Vulcax",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "金工火神",
+    "en": "Vulkar",
+    "category": "rifle",
+    "aliases": [
+      "Vulkar Wraith",
+      "金工火神·亡魂"
+    ]
+  },
+  {
+    "zh": "金工火枪",
+    "en": "Vulklok",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "沙皇",
+    "en": "Zarr",
+    "category": "rifle",
+    "aliases": [
+      "Kuva Zarr",
+      "赤毒·沙皇"
+    ]
+  },
+  {
+    "zh": "天穹之顶",
+    "en": "Zenith",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
+    "zh": "诸葛连弩",
+    "en": "Zhuge",
+    "category": "rifle",
+    "aliases": [
+      "Zhuge Prime",
+      "诸葛连弩 Prime"
+    ]
+  },
+  {
+    "zh": "弧电离子枪",
+    "en": "Arca Plasmor",
+    "category": "shotgun",
+    "aliases": [
+      "Tenet Arca Plasmor",
+      "信条·弧电离子枪"
+    ]
+  },
+  {
+    "zh": "碎裂者",
+    "en": "Astilla",
+    "category": "shotgun",
+    "aliases": [
+      "Astilla Prime",
+      "碎裂者 Prime"
+    ]
+  },
+  {
+    "zh": "野猪",
+    "en": "Boar",
+    "category": "shotgun",
+    "aliases": [
+      "Boar Prime",
+      "野猪 Prime"
+    ]
+  },
+  {
+    "zh": "横痃重炮",
+    "en": "Bubonico",
+    "category": "shotgun",
+    "aliases": [
+      "Coda Bubonico",
+      "终幕·横痃重炮"
+    ]
+  },
+  {
+    "zh": "塞多",
+    "en": "Cedo",
+    "category": "shotgun",
+    "aliases": [
+      "Cedo Prime",
+      "塞多 Prime"
+    ]
+  },
+  {
+    "zh": "终幕·低音爆囊",
+    "en": "Coda Bassocyst",
+    "category": "shotgun",
+    "aliases": []
+  },
+  {
+    "zh": "导热聚焦枪",
+    "en": "Convectrix",
+    "category": "shotgun",
+    "aliases": []
+  },
+  {
+    "zh": "科林斯",
+    "en": "Corinth",
+    "category": "shotgun",
+    "aliases": [
+      "Corinth Prime",
+      "科林斯 Prime"
+    ]
+  },
+  {
+    "zh": "龙骑兵",
+    "en": "Drakgoon",
+    "category": "shotgun",
+    "aliases": [
+      "Kuva Drakgoon",
+      "赤毒·龙骑兵"
+    ]
+  },
+  {
+    "zh": "晶能放射器",
+    "en": "Exergis",
+    "category": "shotgun",
+    "aliases": []
+  },
+  {
+    "zh": "逐枭",
+    "en": "Felarx",
+    "category": "shotgun",
+    "aliases": []
+  },
+  {
+    "zh": "海克",
+    "en": "Hek",
+    "category": "shotgun",
+    "aliases": []
+  },
+  {
+    "zh": "寇恩热能枪",
+    "en": "Kohm",
+    "category": "shotgun",
+    "aliases": [
+      "Kuva Kohm",
+      "赤毒·寇恩热能枪"
+    ]
+  },
+  {
+    "zh": "赤毒·海克",
+    "en": "Kuva Hek",
+    "category": "shotgun",
+    "aliases": []
+  },
+  {
+    "zh": "噬菌者",
+    "en": "Phage",
+    "category": "shotgun",
+    "aliases": []
+  },
+  {
+    "zh": "幻离子",
+    "en": "Phantasma",
+    "category": "shotgun",
+    "aliases": [
+      "Phantasma Prime",
+      "幻离子 Prime"
+    ]
+  },
+  {
+    "zh": "锐铁",
+    "en": "Rauta",
+    "category": "shotgun",
+    "aliases": []
+  },
+  {
+    "zh": "鳄神",
+    "en": "Sobek",
+    "category": "shotgun",
+    "aliases": [
+      "Kuva Sobek",
+      "赤毒·鳄神"
+    ]
+  },
+  {
+    "zh": "石晶之花",
+    "en": "Steflos",
+    "category": "shotgun",
+    "aliases": []
+  },
+  {
+    "zh": "斯特朗",
+    "en": "Strun",
+    "category": "shotgun",
+    "aliases": [
+      "MK1-Strun",
+      "MK1-斯特朗",
+      "Strun Prime",
+      "Strun Wraith",
+      "斯特朗 Prime",
+      "斯特朗·亡魂"
+    ]
+  },
+  {
+    "zh": "扫除者",
+    "en": "Sweeper",
+    "category": "shotgun",
+    "aliases": [
+      "Sweeper Prime",
+      "扫除者 Prime"
+    ]
+  },
+  {
+    "zh": "猛虎",
+    "en": "Tigris",
+    "category": "shotgun",
+    "aliases": [
+      "Sancti Tigris",
+      "Tigris Prime",
+      "圣洁·猛虎",
+      "猛虎 Prime"
+    ]
+  },
+  {
+    "zh": "勇气·海克",
+    "en": "Vaykor Hek",
+    "category": "shotgun",
+    "aliases": []
+  },
+  {
+    "zh": "宝拉",
+    "en": "Balla",
+    "category": "zaw",
+    "aliases": []
+  },
+  {
+    "zh": "西亚什",
+    "en": "Cyath",
+    "category": "zaw",
+    "aliases": []
+  },
+  {
+    "zh": "德塔特",
+    "en": "Dehtat",
+    "category": "zaw",
+    "aliases": []
+  },
+  {
+    "zh": "多克拉姆",
+    "en": "Dokrahm",
+    "category": "zaw",
+    "aliases": []
+  },
+  {
+    "zh": "客隆什",
+    "en": "Kronsh",
+    "category": "zaw",
+    "aliases": []
+  },
+  {
+    "zh": "密丸",
+    "en": "Mewan",
+    "category": "zaw",
+    "aliases": []
+  },
+  {
+    "zh": "乌尔萨",
+    "en": "Ooltha",
+    "category": "zaw",
+    "aliases": []
+  },
+  {
+    "zh": "瘟疫 奇沃",
+    "en": "Plague Keewar",
+    "category": "zaw",
+    "aliases": []
+  },
+  {
+    "zh": "瘟疫 克里帕丝",
+    "en": "Plague Kripath",
+    "category": "zaw",
+    "aliases": []
+  },
+  {
+    "zh": "拉比威",
+    "en": "Rabvee",
+    "category": "zaw",
+    "aliases": []
+  },
+  {
+    "zh": "瑟普梵",
+    "en": "Sepfahn",
+    "category": "zaw",
+    "aliases": []
+  }
+]

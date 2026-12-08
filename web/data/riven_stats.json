@@ -1,0 +1,3890 @@
+{
+  "rifle": [
+    {
+      "tag": "WeaponArmorPiercingDamageMod",
+      "zh": "穿刺伤害",
+      "en": "Puncture",
+      "aliases": [
+        "穿刺"
+      ],
+      "unit": "percent",
+      "base_r8": 119.97,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponPunctureDamage",
+      "export_value": 0.01333,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponCritChanceMod",
+      "zh": "暴击几率",
+      "en": "Critical Chance",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 149.994,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponCritChance",
+      "export_value": 0.016666,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponCritDamageMod",
+      "zh": "暴击伤害",
+      "en": "Critical Damage",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 119.997,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponCritDamage",
+      "export_value": 0.013333,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponElectricityDamageMod",
+      "zh": "电击伤害",
+      "en": "Electricity",
+      "aliases": [
+        "电击"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponElectricityDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponFireDamageMod",
+      "zh": "火焰伤害",
+      "en": "Heat",
+      "aliases": [
+        "火焰"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFireDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponFireRateMod",
+      "zh": "射速",
+      "en": "Fire Rate",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 60.03,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFireRate",
+      "export_value": 0.00667,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFreezeDamageMod",
+      "zh": "冰冻伤害",
+      "en": "Cold",
+      "aliases": [
+        "冰冻"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFreezeDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponImpactDamageMod",
+      "zh": "冲击伤害",
+      "en": "Impact",
+      "aliases": [
+        "冲击"
+      ],
+      "unit": "percent",
+      "base_r8": 119.997,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponImpactDamage",
+      "export_value": 0.013333,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponProcTimeMod",
+      "zh": "触发时间",
+      "en": "Status Duration",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 100.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponProcTimeModDesc",
+      "export_value": 0.01111,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponSlashDamageMod",
+      "zh": "切割伤害",
+      "en": "Slash",
+      "aliases": [
+        "切割"
+      ],
+      "unit": "percent",
+      "base_r8": 119.997,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponSlashDamage",
+      "export_value": 0.013333,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponStunChanceMod",
+      "zh": "触发几率",
+      "en": "Status Chance",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/StatusChance",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponToxinDamageMod",
+      "zh": "毒素伤害",
+      "en": "Toxin",
+      "aliases": [
+        "毒素"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponPoisonDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponAmmoMaxMod",
+      "zh": "弹药最大值",
+      "en": "Ammo Maximum",
+      "aliases": [
+        "最大弹药",
+        "最大弹药量"
+      ],
+      "unit": "percent",
+      "base_r8": 49.95,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponMaxAmmoModDesc",
+      "export_value": 0.00555,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponClipMaxMod",
+      "zh": "弹匣容量",
+      "en": "Magazine Capacity",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 50.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponClipMaxModDesc",
+      "export_value": 0.005555,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponDamageAmountMod",
+      "zh": "伤害",
+      "en": "Damage",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 165.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponDamageModDesc",
+      "export_value": 0.018333,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFireIterationsMod",
+      "zh": "多重射击",
+      "en": "Multishot",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponMultishotModDesc",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponProjectileSpeedMod",
+      "zh": "投射物速度",
+      "en": "Projectile Speed",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponProjectileSpeedModDesc",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponPunctureDepthMod",
+      "zh": "穿透",
+      "en": "Punch Through",
+      "aliases": [],
+      "unit": "meters",
+      "base_r8": 2.7,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponPunctureDepthModDesc",
+      "export_value": 0.03,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponRecoilReductionMod",
+      "zh": "武器后坐力",
+      "en": "Weapon Recoil",
+      "aliases": [
+        "后坐力"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponRecoilModDesc",
+      "export_value": -0.01,
+      "invert_sign": true,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponReloadSpeedMod",
+      "zh": "装填速度",
+      "en": "Reload Speed",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 50.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponReloadSpeedModDesc",
+      "export_value": 0.005555,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageCorpus",
+      "zh": "对科普斯的伤害",
+      "en": "Damage to Corpus",
+      "aliases": [
+        "对 Corpus 的伤害",
+        "对Corpus的伤害",
+        "对科普斯伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFactionDamageCorpusDesc",
+      "export_value": 0.005,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageGrineer",
+      "zh": "对克隆尼的伤害",
+      "en": "Damage to Grineer",
+      "aliases": [
+        "对 Grineer 的伤害",
+        "对Grineer的伤害",
+        "对克隆尼伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFactionDamageGrineerDesc",
+      "export_value": 0.005,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageInfested",
+      "zh": "对感染者的伤害",
+      "en": "Damage to Infested",
+      "aliases": [
+        "对 Infested 的伤害",
+        "对Infested的伤害",
+        "对感染者伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFactionDamageInfestedDesc",
+      "export_value": 0.005,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponZoomFovMod",
+      "zh": "变焦",
+      "en": "Zoom",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 59.994,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponZoomModDesc",
+      "export_value": 0.006666,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponWeakpointDamage",
+      "zh": "弱点伤害",
+      "en": "Weak Point Damage",
+      "aliases": [
+        "弱点伤"
+      ],
+      "unit": "percent",
+      "base_r8": 225.0,
+      "loc_tag": "|val|% Weak Point Damage",
+      "export_value": 0.025,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponWeakpointCriticalChance",
+      "zh": "弱点暴击几率",
+      "en": "Weak Point Critical Chance",
+      "aliases": [
+        "弱点暴率"
+      ],
+      "unit": "percent",
+      "base_r8": 247.5,
+      "loc_tag": "|val|% Weak Point Critical Chance",
+      "export_value": 0.0275,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponAmmoEfficiency",
+      "zh": "弹药效率",
+      "en": "Ammo Efficiency",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 45.0,
+      "loc_tag": "|val|% Ammo Efficiency",
+      "export_value": -0.0049999999,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponMagazineReloadHolstered",
+      "zh": "收起武器时弹匣每秒自动装填",
+      "en": "Magazine Reloaded/s when Holstered",
+      "aliases": [
+        "收起时每秒装填弹匣",
+        "收起时每秒自动装填",
+        "收起时每秒装填"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% Magazine Reloaded/s when Holstered",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponStatusDamage",
+      "zh": "异常状态伤害",
+      "en": "Status Damage",
+      "aliases": [
+        "异常伤害",
+        "状态伤害"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% Status Damage",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponGasDamageMod",
+      "zh": "毒气伤害",
+      "en": "Gas",
+      "aliases": [
+        "毒气"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_GAS_COLOR>Gas",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponCorrosiveDamageMod",
+      "zh": "腐蚀伤害",
+      "en": "Corrosive",
+      "aliases": [
+        "腐蚀"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_CORROSIVE_COLOR>Corrosive",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponViralDamageMod",
+      "zh": "病毒伤害",
+      "en": "Viral",
+      "aliases": [
+        "病毒"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_VIRAL_COLOR>Viral",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponRadiationDamageMod",
+      "zh": "辐射伤害",
+      "en": "Radiation",
+      "aliases": [
+        "辐射"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_RADIATION_COLOR>Radiation",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponBlastDamageMod",
+      "zh": "爆炸伤害",
+      "en": "Blast",
+      "aliases": [
+        "爆炸"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_EXPLOSION_COLOR>Blast",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponMagneticDamageMod",
+      "zh": "磁力伤害",
+      "en": "Magnetic",
+      "aliases": [
+        "磁力"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_MAGNETIC_COLOR>Magnetic",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponFactionDamageOrokin",
+      "zh": "对奥罗金的伤害",
+      "en": "Damage to Orokin",
+      "aliases": [
+        "对Orokin的伤害",
+        "对奥罗金伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "|val| Damage to Orokin",
+      "export_value": 0.0049999999,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageTechrot",
+      "zh": "对科腐者的伤害",
+      "en": "Damage to Techrot",
+      "aliases": [
+        "对Techrot的伤害",
+        "对科腐者伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "|val| Damage to Techrot",
+      "export_value": 0.0049999999,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageScaldra",
+      "zh": "对炽蛇军的伤害",
+      "en": "Damage to Scaldra",
+      "aliases": [
+        "对Scaldra的伤害",
+        "对炽蛇军伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "|val| Damage to Scaldra",
+      "export_value": 0.0049999999,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    }
+  ],
+  "shotgun": [
+    {
+      "tag": "WeaponArmorPiercingDamageMod",
+      "zh": "穿刺伤害",
+      "en": "Puncture",
+      "aliases": [
+        "穿刺"
+      ],
+      "unit": "percent",
+      "base_r8": 119.97,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponPunctureDamage",
+      "export_value": 0.01333,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponCritChanceMod",
+      "zh": "暴击几率",
+      "en": "Critical Chance",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponCritChance",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponCritDamageMod",
+      "zh": "暴击伤害",
+      "en": "Critical Damage",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponCritDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponElectricityDamageMod",
+      "zh": "电击伤害",
+      "en": "Electricity",
+      "aliases": [
+        "电击"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponElectricityDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponFireDamageMod",
+      "zh": "火焰伤害",
+      "en": "Heat",
+      "aliases": [
+        "火焰"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFireDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponFireRateMod",
+      "zh": "射速",
+      "en": "Fire Rate",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFireRate",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFreezeDamageMod",
+      "zh": "冰冻伤害",
+      "en": "Cold",
+      "aliases": [
+        "冰冻"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFreezeDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponImpactDamageMod",
+      "zh": "冲击伤害",
+      "en": "Impact",
+      "aliases": [
+        "冲击"
+      ],
+      "unit": "percent",
+      "base_r8": 119.997,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponImpactDamage",
+      "export_value": 0.013333,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponProcTimeMod",
+      "zh": "触发时间",
+      "en": "Status Duration",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 99.99,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponProcTimeModDesc",
+      "export_value": 0.01111,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponSlashDamageMod",
+      "zh": "切割伤害",
+      "en": "Slash",
+      "aliases": [
+        "切割"
+      ],
+      "unit": "percent",
+      "base_r8": 119.997,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponSlashDamage",
+      "export_value": 0.013333,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponStunChanceMod",
+      "zh": "触发几率",
+      "en": "Status Chance",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/StatusChance",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponToxinDamageMod",
+      "zh": "毒素伤害",
+      "en": "Toxin",
+      "aliases": [
+        "毒素"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponPoisonDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponAmmoMaxMod",
+      "zh": "弹药最大值",
+      "en": "Ammo Maximum",
+      "aliases": [
+        "最大弹药",
+        "最大弹药量"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponMaxAmmoModDesc",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponClipMaxMod",
+      "zh": "弹匣容量",
+      "en": "Magazine Capacity",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 49.995,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponClipMaxModDesc",
+      "export_value": 0.005555,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponDamageAmountMod",
+      "zh": "伤害",
+      "en": "Damage",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 164.7,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponDamageModDesc",
+      "export_value": 0.0183,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFireIterationsMod",
+      "zh": "多重射击",
+      "en": "Multishot",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 119.7,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponMultishotModDesc",
+      "export_value": 0.0133,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponProjectileSpeedMod",
+      "zh": "投射物速度",
+      "en": "Projectile Speed",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponProjectileSpeedModDesc",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponPunctureDepthMod",
+      "zh": "穿透",
+      "en": "Punch Through",
+      "aliases": [],
+      "unit": "meters",
+      "base_r8": 2.7,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponPunctureDepthModDesc",
+      "export_value": 0.03,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponRecoilReductionMod",
+      "zh": "武器后坐力",
+      "en": "Weapon Recoil",
+      "aliases": [
+        "后坐力"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponRecoilModDesc",
+      "export_value": -0.01,
+      "invert_sign": true,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponReloadSpeedMod",
+      "zh": "装填速度",
+      "en": "Reload Speed",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 49.995,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponReloadSpeedModDesc",
+      "export_value": 0.005555,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageCorpus",
+      "zh": "对科普斯的伤害",
+      "en": "Damage to Corpus",
+      "aliases": [
+        "对 Corpus 的伤害",
+        "对Corpus的伤害",
+        "对科普斯伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFactionDamageCorpusDesc",
+      "export_value": 0.005,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageGrineer",
+      "zh": "对克隆尼的伤害",
+      "en": "Damage to Grineer",
+      "aliases": [
+        "对 Grineer 的伤害",
+        "对Grineer的伤害",
+        "对克隆尼伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFactionDamageGrineerDesc",
+      "export_value": 0.005,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageInfested",
+      "zh": "对感染者的伤害",
+      "en": "Damage to Infested",
+      "aliases": [
+        "对 Infested 的伤害",
+        "对Infested的伤害",
+        "对感染者伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFactionDamageInfestedDesc",
+      "export_value": 0.005,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponWeakpointDamage",
+      "zh": "弱点伤害",
+      "en": "Weak Point Damage",
+      "aliases": [
+        "弱点伤"
+      ],
+      "unit": "percent",
+      "base_r8": 225.0,
+      "loc_tag": "|val|% Weak Point Damage",
+      "export_value": 0.025,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponWeakpointCriticalChance",
+      "zh": "弱点暴击几率",
+      "en": "Weak Point Critical Chance",
+      "aliases": [
+        "弱点暴率"
+      ],
+      "unit": "percent",
+      "base_r8": 247.5,
+      "loc_tag": "|val|% Weak Point Critical Chance",
+      "export_value": 0.0275,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponAmmoEfficiency",
+      "zh": "弹药效率",
+      "en": "Ammo Efficiency",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 45.0,
+      "loc_tag": "|val|% Ammo Efficiency",
+      "export_value": -0.0049999999,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponMagazineReloadHolstered",
+      "zh": "收起武器时弹匣每秒自动装填",
+      "en": "Magazine Reloaded/s when Holstered",
+      "aliases": [
+        "收起时每秒装填弹匣",
+        "收起时每秒自动装填",
+        "收起时每秒装填"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% Magazine Reloaded/s when Holstered",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponStatusDamage",
+      "zh": "异常状态伤害",
+      "en": "Status Damage",
+      "aliases": [
+        "异常伤害",
+        "状态伤害"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% Status Damage",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponGasDamageMod",
+      "zh": "毒气伤害",
+      "en": "Gas",
+      "aliases": [
+        "毒气"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_GAS_COLOR>Gas",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponCorrosiveDamageMod",
+      "zh": "腐蚀伤害",
+      "en": "Corrosive",
+      "aliases": [
+        "腐蚀"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_CORROSIVE_COLOR>Corrosive",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponViralDamageMod",
+      "zh": "病毒伤害",
+      "en": "Viral",
+      "aliases": [
+        "病毒"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_VIRAL_COLOR>Viral",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponRadiationDamageMod",
+      "zh": "辐射伤害",
+      "en": "Radiation",
+      "aliases": [
+        "辐射"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_RADIATION_COLOR>Radiation",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponBlastDamageMod",
+      "zh": "爆炸伤害",
+      "en": "Blast",
+      "aliases": [
+        "爆炸"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_EXPLOSION_COLOR>Blast",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponMagneticDamageMod",
+      "zh": "磁力伤害",
+      "en": "Magnetic",
+      "aliases": [
+        "磁力"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_MAGNETIC_COLOR>Magnetic",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponFactionDamageOrokin",
+      "zh": "对奥罗金的伤害",
+      "en": "Damage to Orokin",
+      "aliases": [
+        "对Orokin的伤害",
+        "对奥罗金伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "|val| Damage to Orokin",
+      "export_value": 0.0049999999,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageTechrot",
+      "zh": "对科腐者的伤害",
+      "en": "Damage to Techrot",
+      "aliases": [
+        "对Techrot的伤害",
+        "对科腐者伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "|val| Damage to Techrot",
+      "export_value": 0.0049999999,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageScaldra",
+      "zh": "对炽蛇军的伤害",
+      "en": "Damage to Scaldra",
+      "aliases": [
+        "对Scaldra的伤害",
+        "对炽蛇军伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "|val| Damage to Scaldra",
+      "export_value": 0.0049999999,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponZoomFovMod",
+      "zh": "变焦",
+      "en": "Zoom",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 41.994,
+      "loc_tag": "|val|% Zoom",
+      "export_value": 0.0046660001,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    }
+  ],
+  "pistol": [
+    {
+      "tag": "WeaponArmorPiercingDamageMod",
+      "zh": "穿刺伤害",
+      "en": "Puncture",
+      "aliases": [
+        "穿刺"
+      ],
+      "unit": "percent",
+      "base_r8": 119.97,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponPunctureDamage",
+      "export_value": 0.01333,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponCritChanceMod",
+      "zh": "暴击几率",
+      "en": "Critical Chance",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 149.994,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponCritChance",
+      "export_value": 0.016666,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponCritDamageMod",
+      "zh": "暴击伤害",
+      "en": "Critical Damage",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponCritDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponElectricityDamageMod",
+      "zh": "电击伤害",
+      "en": "Electricity",
+      "aliases": [
+        "电击"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponElectricityDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponFireDamageMod",
+      "zh": "火焰伤害",
+      "en": "Heat",
+      "aliases": [
+        "火焰"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFireDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponFireRateMod",
+      "zh": "射速",
+      "en": "Fire Rate",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 74.7,
+      "loc_tag": "/Lotus/Language/Upgrades/FireRateModDesc",
+      "export_value": 0.0083,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFreezeDamageMod",
+      "zh": "冰冻伤害",
+      "en": "Cold",
+      "aliases": [
+        "冰冻"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFreezeDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponImpactDamageMod",
+      "zh": "冲击伤害",
+      "en": "Impact",
+      "aliases": [
+        "冲击"
+      ],
+      "unit": "percent",
+      "base_r8": 119.997,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponImpactDamage",
+      "export_value": 0.013333,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponProcTimeMod",
+      "zh": "触发时间",
+      "en": "Status Duration",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 99.99,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponProcTimeModDesc",
+      "export_value": 0.01111,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponSlashDamageMod",
+      "zh": "切割伤害",
+      "en": "Slash",
+      "aliases": [
+        "切割"
+      ],
+      "unit": "percent",
+      "base_r8": 119.997,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponSlashDamage",
+      "export_value": 0.013333,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponStunChanceMod",
+      "zh": "触发几率",
+      "en": "Status Chance",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/StatusChance",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponToxinDamageMod",
+      "zh": "毒素伤害",
+      "en": "Toxin",
+      "aliases": [
+        "毒素"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponPoisonDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponAmmoMaxMod",
+      "zh": "弹药最大值",
+      "en": "Ammo Maximum",
+      "aliases": [
+        "最大弹药",
+        "最大弹药量"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponMaxAmmoModDesc",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponClipMaxMod",
+      "zh": "弹匣容量",
+      "en": "Magazine Capacity",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 49.995,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponClipMaxModDesc",
+      "export_value": 0.005555,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponDamageAmountMod",
+      "zh": "伤害",
+      "en": "Damage",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 219.6,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponDamageModDesc",
+      "export_value": 0.0244,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFireIterationsMod",
+      "zh": "多重射击",
+      "en": "Multishot",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 119.7,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponMultishotModDesc",
+      "export_value": 0.0133,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponProjectileSpeedMod",
+      "zh": "投射物速度",
+      "en": "Projectile Speed",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponProjectileSpeedModDesc",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponPunctureDepthMod",
+      "zh": "穿透",
+      "en": "Punch Through",
+      "aliases": [],
+      "unit": "meters",
+      "base_r8": 2.7,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponPunctureDepthModDesc",
+      "export_value": 0.03,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponRecoilReductionMod",
+      "zh": "武器后坐力",
+      "en": "Weapon Recoil",
+      "aliases": [
+        "后坐力"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponRecoilModDesc",
+      "export_value": -0.01,
+      "invert_sign": true,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponReloadSpeedMod",
+      "zh": "装填速度",
+      "en": "Reload Speed",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 49.995,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponReloadSpeedModDesc",
+      "export_value": 0.005555,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageCorpus",
+      "zh": "对科普斯的伤害",
+      "en": "Damage to Corpus",
+      "aliases": [
+        "对 Corpus 的伤害",
+        "对Corpus的伤害",
+        "对科普斯伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFactionDamageCorpusDesc",
+      "export_value": 0.005,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageGrineer",
+      "zh": "对克隆尼的伤害",
+      "en": "Damage to Grineer",
+      "aliases": [
+        "对 Grineer 的伤害",
+        "对Grineer的伤害",
+        "对克隆尼伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFactionDamageGrineerDesc",
+      "export_value": 0.005,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageInfested",
+      "zh": "对感染者的伤害",
+      "en": "Damage to Infested",
+      "aliases": [
+        "对 Infested 的伤害",
+        "对Infested的伤害",
+        "对感染者伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFactionDamageInfestedDesc",
+      "export_value": 0.005,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponZoomFovMod",
+      "zh": "变焦",
+      "en": "Zoom",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 80.1,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponZoomModDesc",
+      "export_value": 0.0089,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponWeakpointDamage",
+      "zh": "弱点伤害",
+      "en": "Weak Point Damage",
+      "aliases": [
+        "弱点伤"
+      ],
+      "unit": "percent",
+      "base_r8": 225.0,
+      "loc_tag": "|val|% Weak Point Damage",
+      "export_value": 0.025,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponWeakpointCriticalChance",
+      "zh": "弱点暴击几率",
+      "en": "Weak Point Critical Chance",
+      "aliases": [
+        "弱点暴率"
+      ],
+      "unit": "percent",
+      "base_r8": 247.5,
+      "loc_tag": "|val|% Weak Point Critical Chance",
+      "export_value": 0.0275,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponAmmoEfficiency",
+      "zh": "弹药效率",
+      "en": "Ammo Efficiency",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 45.0,
+      "loc_tag": "|val|% Ammo Efficiency",
+      "export_value": -0.0049999999,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponMagazineReloadHolstered",
+      "zh": "收起武器时弹匣每秒自动装填",
+      "en": "Magazine Reloaded/s when Holstered",
+      "aliases": [
+        "收起时每秒装填弹匣",
+        "收起时每秒自动装填",
+        "收起时每秒装填"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% Magazine Reloaded/s when Holstered",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponStatusDamage",
+      "zh": "异常状态伤害",
+      "en": "Status Damage",
+      "aliases": [
+        "异常伤害",
+        "状态伤害"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% Status Damage",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponGasDamageMod",
+      "zh": "毒气伤害",
+      "en": "Gas",
+      "aliases": [
+        "毒气"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_GAS_COLOR>Gas",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponCorrosiveDamageMod",
+      "zh": "腐蚀伤害",
+      "en": "Corrosive",
+      "aliases": [
+        "腐蚀"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_CORROSIVE_COLOR>Corrosive",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponViralDamageMod",
+      "zh": "病毒伤害",
+      "en": "Viral",
+      "aliases": [
+        "病毒"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_VIRAL_COLOR>Viral",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponRadiationDamageMod",
+      "zh": "辐射伤害",
+      "en": "Radiation",
+      "aliases": [
+        "辐射"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_RADIATION_COLOR>Radiation",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponBlastDamageMod",
+      "zh": "爆炸伤害",
+      "en": "Blast",
+      "aliases": [
+        "爆炸"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_EXPLOSION_COLOR>Blast",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponMagneticDamageMod",
+      "zh": "磁力伤害",
+      "en": "Magnetic",
+      "aliases": [
+        "磁力"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_MAGNETIC_COLOR>Magnetic",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponFactionDamageOrokin",
+      "zh": "对奥罗金的伤害",
+      "en": "Damage to Orokin",
+      "aliases": [
+        "对Orokin的伤害",
+        "对奥罗金伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "|val| Damage to Orokin",
+      "export_value": 0.0049999999,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageTechrot",
+      "zh": "对科腐者的伤害",
+      "en": "Damage to Techrot",
+      "aliases": [
+        "对Techrot的伤害",
+        "对科腐者伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "|val| Damage to Techrot",
+      "export_value": 0.0049999999,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageScaldra",
+      "zh": "对炽蛇军的伤害",
+      "en": "Damage to Scaldra",
+      "aliases": [
+        "对Scaldra的伤害",
+        "对炽蛇军伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "|val| Damage to Scaldra",
+      "export_value": 0.0049999999,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    }
+  ],
+  "melee": [
+    {
+      "tag": "WeaponMeleeDamageMod",
+      "zh": "近战伤害",
+      "en": "Melee Damage",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 164.7,
+      "loc_tag": "/Lotus/Language/Upgrades/MeleeDamageBuffDesc",
+      "export_value": 0.0183,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponArmorPiercingDamageMod",
+      "zh": "穿刺伤害",
+      "en": "Puncture",
+      "aliases": [
+        "穿刺"
+      ],
+      "unit": "percent",
+      "base_r8": 119.7,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponPunctureDamage",
+      "export_value": 0.0133,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponImpactDamageMod",
+      "zh": "冲击伤害",
+      "en": "Impact",
+      "aliases": [
+        "冲击"
+      ],
+      "unit": "percent",
+      "base_r8": 119.7,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponImpactDamage",
+      "export_value": 0.0133,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponSlashDamageMod",
+      "zh": "切割伤害",
+      "en": "Slash",
+      "aliases": [
+        "切割"
+      ],
+      "unit": "percent",
+      "base_r8": 119.7,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponSlashDamage",
+      "export_value": 0.0133,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponCritChanceMod",
+      "zh": "暴击几率",
+      "en": "Critical Chance",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 180.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponHeavyCritChance",
+      "export_value": 0.02,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponCritDamageMod",
+      "zh": "暴击伤害",
+      "en": "Critical Damage",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponCritDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponElectricityDamageMod",
+      "zh": "电击伤害",
+      "en": "Electricity",
+      "aliases": [
+        "电击"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponElectricityDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponFireDamageMod",
+      "zh": "火焰伤害",
+      "en": "Heat",
+      "aliases": [
+        "火焰"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFireDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponFreezeDamageMod",
+      "zh": "冰冻伤害",
+      "en": "Cold",
+      "aliases": [
+        "冰冻"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFreezeDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponToxinDamageMod",
+      "zh": "毒素伤害",
+      "en": "Toxin",
+      "aliases": [
+        "毒素"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponPoisonDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponProcTimeMod",
+      "zh": "触发时间",
+      "en": "Status Duration",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 99.99,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponProcTimeModDesc",
+      "export_value": 0.01111,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponMeleeFactionDamageCorpus",
+      "zh": "对科普斯的伤害",
+      "en": "Damage to Corpus",
+      "aliases": [
+        "对 Corpus 的伤害",
+        "对Corpus的伤害",
+        "对科普斯伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFactionDamageCorpusDesc",
+      "export_value": 0.005,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponMeleeFactionDamageGrineer",
+      "zh": "对克隆尼的伤害",
+      "en": "Damage to Grineer",
+      "aliases": [
+        "对 Grineer 的伤害",
+        "对Grineer的伤害",
+        "对克隆尼伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFactionDamageGrineerDesc",
+      "export_value": 0.005,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponMeleeFactionDamageInfested",
+      "zh": "对感染者的伤害",
+      "en": "Damage to Infested",
+      "aliases": [
+        "对 Infested 的伤害",
+        "对Infested的伤害",
+        "对感染者伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFactionDamageInfestedDesc",
+      "export_value": 0.005,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFireRateMod",
+      "zh": "攻击速度",
+      "en": "Attack Speed",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 54.9,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponMeleeAttackSpeed",
+      "export_value": 0.0061,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponStunChanceMod",
+      "zh": "触发几率",
+      "en": "Status Chance",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/StatusChance",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "ComboDurationMod",
+      "zh": "秒连击持续时间",
+      "en": "s Combo Duration",
+      "aliases": [],
+      "unit": "seconds",
+      "base_r8": 8.1,
+      "loc_tag": "/Lotus/Language/Upgrades/ComboDurationSimpleModDesc",
+      "export_value": 0.09,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "SlideAttackCritChanceMod",
+      "zh": "滑行攻击暴击几率",
+      "en": "Critical Chance for Slide Attack",
+      "aliases": [
+        "滑行攻击时有几率造成暴击",
+        "滑行攻击暴击几率"
+      ],
+      "unit": "percent",
+      "base_r8": 120.006,
+      "loc_tag": "/Lotus/Language/Upgrades/SlideAttackCritChanceModDesc",
+      "export_value": 0.013334,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponMeleeRangeIncMod",
+      "zh": "攻击范围",
+      "en": "Range",
+      "aliases": [],
+      "unit": "meters",
+      "base_r8": 1.9422,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponRangeModDesc",
+      "export_value": 0.02158,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponMeleeFinisherDamageMod",
+      "zh": "处决伤害",
+      "en": "Finisher Damage",
+      "aliases": [
+        "终结伤害"
+      ],
+      "unit": "percent",
+      "base_r8": 119.7,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponMeleeFinisherDmgModDesc",
+      "export_value": 0.0133,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponMeleeComboEfficiencyMod",
+      "zh": "重击效率",
+      "en": "Heavy Attack Efficiency",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 73.44,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponMeleeComboUsageEfficiency",
+      "export_value": 0.00816,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponMeleeComboInitialBonusMod",
+      "zh": "初始连击",
+      "en": "Initial Combo",
+      "aliases": [],
+      "unit": "flat",
+      "base_r8": 24.5016,
+      "loc_tag": "/Lotus/Language/Upgrades/ComboInitialBonusModDesc",
+      "export_value": 0.27224,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponMeleeComboPointsOnHitMod",
+      "zh": "的几率来获得连击数",
+      "en": "Chance to Gain Combo Count",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 104.85,
+      "loc_tag": "/Lotus/Language/Upgrades/ComboPointsMissOnHitMod",
+      "export_value": -0.01165,
+      "invert_sign": false,
+      "can_be_buff": false,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponMeleeComboBonusOnHitMod",
+      "zh": "额外连击数几率",
+      "en": "Additional Combo Count Chance",
+      "aliases": [
+        "额外连击几率"
+      ],
+      "unit": "percent",
+      "base_r8": 58.77,
+      "loc_tag": "/Lotus/Language/Upgrades/MeleeComboGainExtraChance",
+      "export_value": 0.00653,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponMeleeHeavyAttackDamageMod",
+      "zh": "在重击时的近战伤害",
+      "en": "Melee Damage on Heavy Attack",
+      "aliases": [
+        "重击近战伤害",
+        "重击伤害"
+      ],
+      "unit": "percent",
+      "base_r8": 119.7,
+      "loc_tag": "|val|% Melee Damage on Heavy Attack",
+      "export_value": 0.0133,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponMeleeHeavyAttackChargeMod",
+      "zh": "重击准备速度",
+      "en": "Heavy Attack Wind Up Speed",
+      "aliases": [
+        "重击蓄力速度"
+      ],
+      "unit": "percent",
+      "base_r8": 119.7,
+      "loc_tag": "|val|% Heavy Attack Wind Up Speed",
+      "export_value": 0.0133,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponMeleeParryAngleMod",
+      "zh": "招架角度",
+      "en": "Parry Angle",
+      "aliases": [
+        "格挡角度"
+      ],
+      "unit": "flat",
+      "base_r8": 81.0,
+      "loc_tag": "|val| Parry Angle",
+      "export_value": 0.0089999996,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponMeleeSlamDamageMod",
+      "zh": "震地攻击伤害",
+      "en": "Slam Attack Damage",
+      "aliases": [
+        "震地伤害"
+      ],
+      "unit": "percent",
+      "base_r8": 119.7,
+      "loc_tag": "|val|% Slam Attack Damage",
+      "export_value": 0.0133,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponGasDamageMod",
+      "zh": "毒气伤害",
+      "en": "Gas",
+      "aliases": [
+        "毒气"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_GAS_COLOR>Gas",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponCorrosiveDamageMod",
+      "zh": "腐蚀伤害",
+      "en": "Corrosive",
+      "aliases": [
+        "腐蚀"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_CORROSIVE_COLOR>Corrosive",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponViralDamageMod",
+      "zh": "病毒伤害",
+      "en": "Viral",
+      "aliases": [
+        "病毒"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_VIRAL_COLOR>Viral",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponRadiationDamageMod",
+      "zh": "辐射伤害",
+      "en": "Radiation",
+      "aliases": [
+        "辐射"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_RADIATION_COLOR>Radiation",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponBlastDamageMod",
+      "zh": "爆炸伤害",
+      "en": "Blast",
+      "aliases": [
+        "爆炸"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_EXPLOSION_COLOR>Blast",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponMagneticDamageMod",
+      "zh": "磁力伤害",
+      "en": "Magnetic",
+      "aliases": [
+        "磁力"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_MAGNETIC_COLOR>Magnetic",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponFactionDamageOrokin",
+      "zh": "对奥罗金的伤害",
+      "en": "Damage to Orokin",
+      "aliases": [
+        "对Orokin的伤害",
+        "对奥罗金伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "|val| Damage to Orokin",
+      "export_value": 0.0049999999,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageTechrot",
+      "zh": "对科腐者的伤害",
+      "en": "Damage to Techrot",
+      "aliases": [
+        "对Techrot的伤害",
+        "对科腐者伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "|val| Damage to Techrot",
+      "export_value": 0.0049999999,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageScaldra",
+      "zh": "对炽蛇军的伤害",
+      "en": "Damage to Scaldra",
+      "aliases": [
+        "对Scaldra的伤害",
+        "对炽蛇军伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "|val| Damage to Scaldra",
+      "export_value": 0.0049999999,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponStatusDamage",
+      "zh": "异常状态伤害",
+      "en": "Status Damage",
+      "aliases": [
+        "异常伤害",
+        "状态伤害"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% Status Damage",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    }
+  ],
+  "kitgun": [
+    {
+      "tag": "WeaponArmorPiercingDamageMod",
+      "zh": "穿刺伤害",
+      "en": "Puncture",
+      "aliases": [
+        "穿刺"
+      ],
+      "unit": "percent",
+      "base_r8": 119.97,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponPunctureDamage",
+      "export_value": 0.01333,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponCritChanceMod",
+      "zh": "暴击几率",
+      "en": "Critical Chance",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 149.994,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponCritChance",
+      "export_value": 0.016666,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponCritDamageMod",
+      "zh": "暴击伤害",
+      "en": "Critical Damage",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponCritDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponElectricityDamageMod",
+      "zh": "电击伤害",
+      "en": "Electricity",
+      "aliases": [
+        "电击"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponElectricityDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponFireDamageMod",
+      "zh": "火焰伤害",
+      "en": "Heat",
+      "aliases": [
+        "火焰"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFireDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponFireRateMod",
+      "zh": "射速",
+      "en": "Fire Rate",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 74.7,
+      "loc_tag": "/Lotus/Language/Upgrades/FireRateModDesc",
+      "export_value": 0.0083,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFreezeDamageMod",
+      "zh": "冰冻伤害",
+      "en": "Cold",
+      "aliases": [
+        "冰冻"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFreezeDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponImpactDamageMod",
+      "zh": "冲击伤害",
+      "en": "Impact",
+      "aliases": [
+        "冲击"
+      ],
+      "unit": "percent",
+      "base_r8": 119.997,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponImpactDamage",
+      "export_value": 0.013333,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponProcTimeMod",
+      "zh": "触发时间",
+      "en": "Status Duration",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 99.99,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponProcTimeModDesc",
+      "export_value": 0.01111,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponSlashDamageMod",
+      "zh": "切割伤害",
+      "en": "Slash",
+      "aliases": [
+        "切割"
+      ],
+      "unit": "percent",
+      "base_r8": 119.997,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponSlashDamage",
+      "export_value": 0.013333,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponStunChanceMod",
+      "zh": "触发几率",
+      "en": "Status Chance",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/StatusChance",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponToxinDamageMod",
+      "zh": "毒素伤害",
+      "en": "Toxin",
+      "aliases": [
+        "毒素"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponPoisonDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponAmmoMaxMod",
+      "zh": "弹药最大值",
+      "en": "Ammo Maximum",
+      "aliases": [
+        "最大弹药",
+        "最大弹药量"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponMaxAmmoModDesc",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponClipMaxMod",
+      "zh": "弹匣容量",
+      "en": "Magazine Capacity",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 49.995,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponClipMaxModDesc",
+      "export_value": 0.005555,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponDamageAmountMod",
+      "zh": "伤害",
+      "en": "Damage",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 219.6,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponDamageModDesc",
+      "export_value": 0.0244,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFireIterationsMod",
+      "zh": "多重射击",
+      "en": "Multishot",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 119.7,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponMultishotModDesc",
+      "export_value": 0.0133,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponProjectileSpeedMod",
+      "zh": "投射物速度",
+      "en": "Projectile Speed",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponProjectileSpeedModDesc",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponPunctureDepthMod",
+      "zh": "穿透",
+      "en": "Punch Through",
+      "aliases": [],
+      "unit": "meters",
+      "base_r8": 2.7,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponPunctureDepthModDesc",
+      "export_value": 0.03,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponRecoilReductionMod",
+      "zh": "武器后坐力",
+      "en": "Weapon Recoil",
+      "aliases": [
+        "后坐力"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponRecoilModDesc",
+      "export_value": -0.01,
+      "invert_sign": true,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponReloadSpeedMod",
+      "zh": "装填速度",
+      "en": "Reload Speed",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 49.995,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponReloadSpeedModDesc",
+      "export_value": 0.005555,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageCorpus",
+      "zh": "对科普斯的伤害",
+      "en": "Damage to Corpus",
+      "aliases": [
+        "对 Corpus 的伤害",
+        "对Corpus的伤害",
+        "对科普斯伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFactionDamageCorpusDesc",
+      "export_value": 0.005,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageGrineer",
+      "zh": "对克隆尼的伤害",
+      "en": "Damage to Grineer",
+      "aliases": [
+        "对 Grineer 的伤害",
+        "对Grineer的伤害",
+        "对克隆尼伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFactionDamageGrineerDesc",
+      "export_value": 0.005,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageInfested",
+      "zh": "对感染者的伤害",
+      "en": "Damage to Infested",
+      "aliases": [
+        "对 Infested 的伤害",
+        "对Infested的伤害",
+        "对感染者伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFactionDamageInfestedDesc",
+      "export_value": 0.005,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponZoomFovMod",
+      "zh": "变焦",
+      "en": "Zoom",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 80.1,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponZoomModDesc",
+      "export_value": 0.0089,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponWeakpointDamage",
+      "zh": "弱点伤害",
+      "en": "Weak Point Damage",
+      "aliases": [
+        "弱点伤"
+      ],
+      "unit": "percent",
+      "base_r8": 225.0,
+      "loc_tag": "|val|% Weak Point Damage",
+      "export_value": 0.025,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponWeakpointCriticalChance",
+      "zh": "弱点暴击几率",
+      "en": "Weak Point Critical Chance",
+      "aliases": [
+        "弱点暴率"
+      ],
+      "unit": "percent",
+      "base_r8": 247.5,
+      "loc_tag": "|val|% Weak Point Critical Chance",
+      "export_value": 0.0275,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponAmmoEfficiency",
+      "zh": "弹药效率",
+      "en": "Ammo Efficiency",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 45.0,
+      "loc_tag": "|val|% Ammo Efficiency",
+      "export_value": -0.0049999999,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponMagazineReloadHolstered",
+      "zh": "收起武器时弹匣每秒自动装填",
+      "en": "Magazine Reloaded/s when Holstered",
+      "aliases": [
+        "收起时每秒装填弹匣",
+        "收起时每秒自动装填",
+        "收起时每秒装填"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% Magazine Reloaded/s when Holstered",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponStatusDamage",
+      "zh": "异常状态伤害",
+      "en": "Status Damage",
+      "aliases": [
+        "异常伤害",
+        "状态伤害"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% Status Damage",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponGasDamageMod",
+      "zh": "毒气伤害",
+      "en": "Gas",
+      "aliases": [
+        "毒气"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_GAS_COLOR>Gas",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponCorrosiveDamageMod",
+      "zh": "腐蚀伤害",
+      "en": "Corrosive",
+      "aliases": [
+        "腐蚀"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_CORROSIVE_COLOR>Corrosive",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponViralDamageMod",
+      "zh": "病毒伤害",
+      "en": "Viral",
+      "aliases": [
+        "病毒"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_VIRAL_COLOR>Viral",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponRadiationDamageMod",
+      "zh": "辐射伤害",
+      "en": "Radiation",
+      "aliases": [
+        "辐射"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_RADIATION_COLOR>Radiation",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponBlastDamageMod",
+      "zh": "爆炸伤害",
+      "en": "Blast",
+      "aliases": [
+        "爆炸"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_EXPLOSION_COLOR>Blast",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponMagneticDamageMod",
+      "zh": "磁力伤害",
+      "en": "Magnetic",
+      "aliases": [
+        "磁力"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_MAGNETIC_COLOR>Magnetic",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponFactionDamageOrokin",
+      "zh": "对奥罗金的伤害",
+      "en": "Damage to Orokin",
+      "aliases": [
+        "对Orokin的伤害",
+        "对奥罗金伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "|val| Damage to Orokin",
+      "export_value": 0.0049999999,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageTechrot",
+      "zh": "对科腐者的伤害",
+      "en": "Damage to Techrot",
+      "aliases": [
+        "对Techrot的伤害",
+        "对科腐者伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "|val| Damage to Techrot",
+      "export_value": 0.0049999999,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageScaldra",
+      "zh": "对炽蛇军的伤害",
+      "en": "Damage to Scaldra",
+      "aliases": [
+        "对Scaldra的伤害",
+        "对炽蛇军伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "|val| Damage to Scaldra",
+      "export_value": 0.0049999999,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    }
+  ],
+  "zaw": [
+    {
+      "tag": "WeaponMeleeDamageMod",
+      "zh": "近战伤害",
+      "en": "Melee Damage",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 164.7,
+      "loc_tag": "/Lotus/Language/Upgrades/MeleeDamageBuffDesc",
+      "export_value": 0.0183,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponArmorPiercingDamageMod",
+      "zh": "穿刺伤害",
+      "en": "Puncture",
+      "aliases": [
+        "穿刺"
+      ],
+      "unit": "percent",
+      "base_r8": 119.7,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponPunctureDamage",
+      "export_value": 0.0133,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponImpactDamageMod",
+      "zh": "冲击伤害",
+      "en": "Impact",
+      "aliases": [
+        "冲击"
+      ],
+      "unit": "percent",
+      "base_r8": 119.7,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponImpactDamage",
+      "export_value": 0.0133,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponSlashDamageMod",
+      "zh": "切割伤害",
+      "en": "Slash",
+      "aliases": [
+        "切割"
+      ],
+      "unit": "percent",
+      "base_r8": 119.7,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponSlashDamage",
+      "export_value": 0.0133,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponCritChanceMod",
+      "zh": "暴击几率",
+      "en": "Critical Chance",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 180.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponHeavyCritChance",
+      "export_value": 0.02,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponCritDamageMod",
+      "zh": "暴击伤害",
+      "en": "Critical Damage",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponCritDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponElectricityDamageMod",
+      "zh": "电击伤害",
+      "en": "Electricity",
+      "aliases": [
+        "电击"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponElectricityDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponFireDamageMod",
+      "zh": "火焰伤害",
+      "en": "Heat",
+      "aliases": [
+        "火焰"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFireDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponFreezeDamageMod",
+      "zh": "冰冻伤害",
+      "en": "Cold",
+      "aliases": [
+        "冰冻"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFreezeDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponToxinDamageMod",
+      "zh": "毒素伤害",
+      "en": "Toxin",
+      "aliases": [
+        "毒素"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponPoisonDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponProcTimeMod",
+      "zh": "触发时间",
+      "en": "Status Duration",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 99.99,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponProcTimeModDesc",
+      "export_value": 0.01111,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponMeleeFactionDamageCorpus",
+      "zh": "对科普斯的伤害",
+      "en": "Damage to Corpus",
+      "aliases": [
+        "对 Corpus 的伤害",
+        "对Corpus的伤害",
+        "对科普斯伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFactionDamageCorpusDesc",
+      "export_value": 0.005,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponMeleeFactionDamageGrineer",
+      "zh": "对克隆尼的伤害",
+      "en": "Damage to Grineer",
+      "aliases": [
+        "对 Grineer 的伤害",
+        "对Grineer的伤害",
+        "对克隆尼伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFactionDamageGrineerDesc",
+      "export_value": 0.005,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponMeleeFactionDamageInfested",
+      "zh": "对感染者的伤害",
+      "en": "Damage to Infested",
+      "aliases": [
+        "对 Infested 的伤害",
+        "对Infested的伤害",
+        "对感染者伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFactionDamageInfestedDesc",
+      "export_value": 0.005,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFireRateMod",
+      "zh": "攻击速度",
+      "en": "Attack Speed",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 54.9,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponMeleeAttackSpeed",
+      "export_value": 0.0061,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponStunChanceMod",
+      "zh": "触发几率",
+      "en": "Status Chance",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/StatusChance",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "ComboDurationMod",
+      "zh": "秒连击持续时间",
+      "en": "s Combo Duration",
+      "aliases": [],
+      "unit": "seconds",
+      "base_r8": 8.1,
+      "loc_tag": "/Lotus/Language/Upgrades/ComboDurationSimpleModDesc",
+      "export_value": 0.09,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "SlideAttackCritChanceMod",
+      "zh": "滑行攻击暴击几率",
+      "en": "Critical Chance for Slide Attack",
+      "aliases": [
+        "滑行攻击时有几率造成暴击",
+        "滑行攻击暴击几率"
+      ],
+      "unit": "percent",
+      "base_r8": 120.006,
+      "loc_tag": "/Lotus/Language/Upgrades/SlideAttackCritChanceModDesc",
+      "export_value": 0.013334,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponMeleeRangeIncMod",
+      "zh": "攻击范围",
+      "en": "Range",
+      "aliases": [],
+      "unit": "meters",
+      "base_r8": 1.9422,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponRangeModDesc",
+      "export_value": 0.02158,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponMeleeFinisherDamageMod",
+      "zh": "处决伤害",
+      "en": "Finisher Damage",
+      "aliases": [
+        "终结伤害"
+      ],
+      "unit": "percent",
+      "base_r8": 119.7,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponMeleeFinisherDmgModDesc",
+      "export_value": 0.0133,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponMeleeComboEfficiencyMod",
+      "zh": "重击效率",
+      "en": "Heavy Attack Efficiency",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 73.44,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponMeleeComboUsageEfficiency",
+      "export_value": 0.00816,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponMeleeComboInitialBonusMod",
+      "zh": "初始连击",
+      "en": "Initial Combo",
+      "aliases": [],
+      "unit": "flat",
+      "base_r8": 24.5016,
+      "loc_tag": "/Lotus/Language/Upgrades/ComboInitialBonusModDesc",
+      "export_value": 0.27224,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponMeleeComboPointsOnHitMod",
+      "zh": "的几率来获得连击数",
+      "en": "Chance to Gain Combo Count",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 104.85,
+      "loc_tag": "/Lotus/Language/Upgrades/ComboPointsMissOnHitMod",
+      "export_value": -0.01165,
+      "invert_sign": false,
+      "can_be_buff": false,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponMeleeComboBonusOnHitMod",
+      "zh": "额外连击数几率",
+      "en": "Additional Combo Count Chance",
+      "aliases": [
+        "额外连击几率"
+      ],
+      "unit": "percent",
+      "base_r8": 58.77,
+      "loc_tag": "/Lotus/Language/Upgrades/MeleeComboGainExtraChance",
+      "export_value": 0.00653,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponMeleeHeavyAttackDamageMod",
+      "zh": "在重击时的近战伤害",
+      "en": "Melee Damage on Heavy Attack",
+      "aliases": [
+        "重击近战伤害",
+        "重击伤害"
+      ],
+      "unit": "percent",
+      "base_r8": 119.7,
+      "loc_tag": "|val|% Melee Damage on Heavy Attack",
+      "export_value": 0.0133,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponMeleeHeavyAttackChargeMod",
+      "zh": "重击准备速度",
+      "en": "Heavy Attack Wind Up Speed",
+      "aliases": [
+        "重击蓄力速度"
+      ],
+      "unit": "percent",
+      "base_r8": 119.7,
+      "loc_tag": "|val|% Heavy Attack Wind Up Speed",
+      "export_value": 0.0133,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponMeleeParryAngleMod",
+      "zh": "招架角度",
+      "en": "Parry Angle",
+      "aliases": [
+        "格挡角度"
+      ],
+      "unit": "flat",
+      "base_r8": 81.0,
+      "loc_tag": "|val| Parry Angle",
+      "export_value": 0.0089999996,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponMeleeSlamDamageMod",
+      "zh": "震地攻击伤害",
+      "en": "Slam Attack Damage",
+      "aliases": [
+        "震地伤害"
+      ],
+      "unit": "percent",
+      "base_r8": 119.7,
+      "loc_tag": "|val|% Slam Attack Damage",
+      "export_value": 0.0133,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponGasDamageMod",
+      "zh": "毒气伤害",
+      "en": "Gas",
+      "aliases": [
+        "毒气"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_GAS_COLOR>Gas",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponCorrosiveDamageMod",
+      "zh": "腐蚀伤害",
+      "en": "Corrosive",
+      "aliases": [
+        "腐蚀"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_CORROSIVE_COLOR>Corrosive",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponViralDamageMod",
+      "zh": "病毒伤害",
+      "en": "Viral",
+      "aliases": [
+        "病毒"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_VIRAL_COLOR>Viral",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponRadiationDamageMod",
+      "zh": "辐射伤害",
+      "en": "Radiation",
+      "aliases": [
+        "辐射"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_RADIATION_COLOR>Radiation",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponBlastDamageMod",
+      "zh": "爆炸伤害",
+      "en": "Blast",
+      "aliases": [
+        "爆炸"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_EXPLOSION_COLOR>Blast",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponMagneticDamageMod",
+      "zh": "磁力伤害",
+      "en": "Magnetic",
+      "aliases": [
+        "磁力"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_MAGNETIC_COLOR>Magnetic",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponFactionDamageOrokin",
+      "zh": "对奥罗金的伤害",
+      "en": "Damage to Orokin",
+      "aliases": [
+        "对Orokin的伤害",
+        "对奥罗金伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "|val| Damage to Orokin",
+      "export_value": 0.0049999999,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageTechrot",
+      "zh": "对科腐者的伤害",
+      "en": "Damage to Techrot",
+      "aliases": [
+        "对Techrot的伤害",
+        "对科腐者伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "|val| Damage to Techrot",
+      "export_value": 0.0049999999,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageScaldra",
+      "zh": "对炽蛇军的伤害",
+      "en": "Damage to Scaldra",
+      "aliases": [
+        "对Scaldra的伤害",
+        "对炽蛇军伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "|val| Damage to Scaldra",
+      "export_value": 0.0049999999,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponStatusDamage",
+      "zh": "异常状态伤害",
+      "en": "Status Damage",
+      "aliases": [
+        "异常伤害",
+        "状态伤害"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% Status Damage",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    }
+  ],
+  "archgun": [
+    {
+      "tag": "WeaponArmorPiercingDamageMod",
+      "zh": "穿刺伤害",
+      "en": "Puncture",
+      "aliases": [
+        "穿刺"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponPunctureDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponCritChanceMod",
+      "zh": "暴击几率",
+      "en": "Critical Chance",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 99.9,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponCritChance",
+      "export_value": 0.0111,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponCritDamageMod",
+      "zh": "暴击伤害",
+      "en": "Critical Damage",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 80.1,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponCritDamage",
+      "export_value": 0.0089,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponElectricityDamageMod",
+      "zh": "电击伤害",
+      "en": "Electricity",
+      "aliases": [
+        "电击"
+      ],
+      "unit": "percent",
+      "base_r8": 119.7,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponElectricityDamage",
+      "export_value": 0.0133,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponFireDamageMod",
+      "zh": "火焰伤害",
+      "en": "Heat",
+      "aliases": [
+        "火焰"
+      ],
+      "unit": "percent",
+      "base_r8": 119.7,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFireDamage",
+      "export_value": 0.0133,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponFireRateMod",
+      "zh": "射速",
+      "en": "Fire Rate",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 60.03,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFireRate",
+      "export_value": 0.00667,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFreezeDamageMod",
+      "zh": "冰冻伤害",
+      "en": "Cold",
+      "aliases": [
+        "冰冻"
+      ],
+      "unit": "percent",
+      "base_r8": 119.7,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFreezeDamage",
+      "export_value": 0.0133,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponImpactDamageMod",
+      "zh": "冲击伤害",
+      "en": "Impact",
+      "aliases": [
+        "冲击"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponImpactDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponProcTimeMod",
+      "zh": "触发时间",
+      "en": "Status Duration",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 99.99,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponProcTimeModDesc",
+      "export_value": 0.01111,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponSlashDamageMod",
+      "zh": "切割伤害",
+      "en": "Slash",
+      "aliases": [
+        "切割"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponSlashDamage",
+      "export_value": 0.01,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponStunChanceMod",
+      "zh": "触发几率",
+      "en": "Status Chance",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 60.3,
+      "loc_tag": "/Lotus/Language/Upgrades/StatusChance",
+      "export_value": 0.0067,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponToxinDamageMod",
+      "zh": "毒素伤害",
+      "en": "Toxin",
+      "aliases": [
+        "毒素"
+      ],
+      "unit": "percent",
+      "base_r8": 119.7,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponPoisonDamage",
+      "export_value": 0.0133,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponAmmoMaxMod",
+      "zh": "弹药最大值",
+      "en": "Ammo Maximum",
+      "aliases": [
+        "最大弹药",
+        "最大弹药量"
+      ],
+      "unit": "percent",
+      "base_r8": 99.9,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponMaxAmmoModDesc",
+      "export_value": 0.0111,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponClipMaxMod",
+      "zh": "弹匣容量",
+      "en": "Magazine Capacity",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 60.3,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponClipMaxModDesc",
+      "export_value": 0.0067,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponDamageAmountMod",
+      "zh": "伤害",
+      "en": "Damage",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 99.9,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponDamageModDesc",
+      "export_value": 0.0111,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFireIterationsMod",
+      "zh": "多重射击",
+      "en": "Multishot",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 60.3,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponMultishotModDesc",
+      "export_value": 0.0067,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponPunctureDepthMod",
+      "zh": "穿透",
+      "en": "Punch Through",
+      "aliases": [],
+      "unit": "meters",
+      "base_r8": 2.7,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponPunctureDepthModDesc",
+      "export_value": 0.03,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponRecoilReductionMod",
+      "zh": "武器后坐力",
+      "en": "Weapon Recoil",
+      "aliases": [
+        "后坐力"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponRecoilModDesc",
+      "export_value": -0.01,
+      "invert_sign": true,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponReloadSpeedMod",
+      "zh": "装填速度",
+      "en": "Reload Speed",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 99.9,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponReloadSpeedModDesc",
+      "export_value": 0.0111,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageCorpus",
+      "zh": "对科普斯的伤害",
+      "en": "Damage to Corpus",
+      "aliases": [
+        "对 Corpus 的伤害",
+        "对Corpus的伤害",
+        "对科普斯伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFactionDamageCorpusDesc",
+      "export_value": 0.005,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageGrineer",
+      "zh": "对克隆尼的伤害",
+      "en": "Damage to Grineer",
+      "aliases": [
+        "对 Grineer 的伤害",
+        "对Grineer的伤害",
+        "对克隆尼伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponFactionDamageGrineerDesc",
+      "export_value": 0.005,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponZoomFovMod",
+      "zh": "变焦",
+      "en": "Zoom",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 59.994,
+      "loc_tag": "/Lotus/Language/Upgrades/WeaponZoomModDesc",
+      "export_value": 0.006666,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageInfested",
+      "zh": "对感染者的伤害",
+      "en": "Damage to Infested",
+      "aliases": [
+        "对Infested的伤害",
+        "对感染者伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "|val| Damage to Infested",
+      "export_value": 0.0049999999,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponWeakpointDamage",
+      "zh": "弱点伤害",
+      "en": "Weak Point Damage",
+      "aliases": [
+        "弱点伤"
+      ],
+      "unit": "percent",
+      "base_r8": 225.0,
+      "loc_tag": "|val|% Weak Point Damage",
+      "export_value": 0.025,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponWeakpointCriticalChance",
+      "zh": "弱点暴击几率",
+      "en": "Weak Point Critical Chance",
+      "aliases": [
+        "弱点暴率"
+      ],
+      "unit": "percent",
+      "base_r8": 247.5,
+      "loc_tag": "|val|% Weak Point Critical Chance",
+      "export_value": 0.0275,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponAmmoEfficiency",
+      "zh": "弹药效率",
+      "en": "Ammo Efficiency",
+      "aliases": [],
+      "unit": "percent",
+      "base_r8": 45.0,
+      "loc_tag": "|val|% Ammo Efficiency",
+      "export_value": -0.0049999999,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponStatusDamage",
+      "zh": "异常状态伤害",
+      "en": "Status Damage",
+      "aliases": [
+        "异常伤害",
+        "状态伤害"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% Status Damage",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponGasDamageMod",
+      "zh": "毒气伤害",
+      "en": "Gas",
+      "aliases": [
+        "毒气"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_GAS_COLOR>Gas",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponCorrosiveDamageMod",
+      "zh": "腐蚀伤害",
+      "en": "Corrosive",
+      "aliases": [
+        "腐蚀"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_CORROSIVE_COLOR>Corrosive",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponViralDamageMod",
+      "zh": "病毒伤害",
+      "en": "Viral",
+      "aliases": [
+        "病毒"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_VIRAL_COLOR>Viral",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponRadiationDamageMod",
+      "zh": "辐射伤害",
+      "en": "Radiation",
+      "aliases": [
+        "辐射"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_RADIATION_COLOR>Radiation",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponBlastDamageMod",
+      "zh": "爆炸伤害",
+      "en": "Blast",
+      "aliases": [
+        "爆炸"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_EXPLOSION_COLOR>Blast",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponMagneticDamageMod",
+      "zh": "磁力伤害",
+      "en": "Magnetic",
+      "aliases": [
+        "磁力"
+      ],
+      "unit": "percent",
+      "base_r8": 90.0,
+      "loc_tag": "|val|% <DT_MAGNETIC_COLOR>Magnetic",
+      "export_value": 0.0099999998,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": false
+    },
+    {
+      "tag": "WeaponFactionDamageOrokin",
+      "zh": "对奥罗金的伤害",
+      "en": "Damage to Orokin",
+      "aliases": [
+        "对Orokin的伤害",
+        "对奥罗金伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "|val| Damage to Orokin",
+      "export_value": 0.0049999999,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageTechrot",
+      "zh": "对科腐者的伤害",
+      "en": "Damage to Techrot",
+      "aliases": [
+        "对Techrot的伤害",
+        "对科腐者伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "|val| Damage to Techrot",
+      "export_value": 0.0049999999,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    },
+    {
+      "tag": "WeaponFactionDamageScaldra",
+      "zh": "对炽蛇军的伤害",
+      "en": "Damage to Scaldra",
+      "aliases": [
+        "对Scaldra的伤害",
+        "对炽蛇军伤害"
+      ],
+      "unit": "faction_multiplier",
+      "base_r8": 45.0,
+      "loc_tag": "|val| Damage to Scaldra",
+      "export_value": 0.0049999999,
+      "invert_sign": false,
+      "can_be_buff": true,
+      "can_be_curse": true
+    }
+  ]
+}

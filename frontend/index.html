@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>紫卡鉴定台 · Warframe</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand"><span class="emblem" aria-hidden="true">◇</span> WARFRAME</div>
+    <span class="online">本地离线</span>
+  </header>
+  <main>
+    <div class="intro">
+      <h1>紫卡鉴定台</h1>
+      <p>识别简体中文紫卡截图，计算词条区间与评级。</p>
+    </div>
+    <div class="workspace">
+      <section class="panel capture" aria-labelledby="capture-title">
+        <div class="section-head"><h2 id="capture-title">卡面截图</h2><kbd>Ctrl + V</kbd></div>
+        <input id="file" type="file" accept="image/*" hidden>
+        <button id="drop" class="drop" type="button">
+          <img id="preview" alt="当前紫卡截图" hidden>
+          <span id="drop-copy"><span class="upload-icon" aria-hidden="true">↑</span><strong>点击上传或拖入截图</strong><small>也可直接粘贴剪贴板图片</small></span>
+        </button>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+      </section>
+      <section class="panel details" aria-labelledby="details-title">
+        <div class="section-head"><h2 id="details-title">卡面信息</h2><span id="weapon-en"></span></div>
+        <div class="fields">
+          <label>武器<input id="weapon" list="weapon-list" placeholder="输入中文或英文武器名" autocomplete="off"><datalist id="weapon-list"></datalist></label>
+          <label>紫卡全称<input id="riven-name" placeholder="识别后自动填入"></label>
+          <label>武器大类<select id="category"></select></label>
+          <label>极性<select id="polarity"><option value="unknown">未知</option><option value="madurai">Y · Madurai</option><option value="vazarin">D · Vazarin</option><option value="naramon">— · Naramon</option></select></label>
+          <label>等级<select id="rank"></select></label>
+          <label>段位<input id="mr" type="number" min="0" step="1"></label>
+          <label>循环次数<input id="rerolls" type="number" min="0" step="1"></label>
+          <label>倾向系数<input id="disposition" type="number" min="0.01" max="100" step="0.01" value="1.20"></label>
+        </div>
+        <div class="section-head stat-head">
+          <h2>词条评级</h2><button id="add" type="button" class="button">＋ 添加词条</button>
+        </div>
+        <div id="warnings" class="warnings" aria-live="polite" hidden></div>
+        <div id="stat-list"></div>
+      </section>
+    </div>
+    <section class="panel history">
+      <div class="section-head"><h2>识别历史</h2><button id="clear" type="button" class="button">清空历史</button></div>
+      <div id="history-list"></div>
+    </section>
+  </main>
+  <template id="stat-template">
+    <article class="stat">
+      <div class="stat-inputs">
+        <select class="tag" aria-label="词条类型"></select>
+        <select class="positive" aria-label="词条正负"><option value="true">正面</option><option value="false">负面</option></select>
+        <label class="value-wrap"><input class="value" type="number" step="any" aria-label="卡面数值"><span class="unit"></span></label>
+        <button class="remove icon-button" type="button" aria-label="删除词条">×</button>
+      </div>
+      <div class="rating" hidden>
+        <div>
+          <div class="track" role="img"><span class="marker"></span></div>
+          <div class="bounds"><span class="low"></span><span class="mid"></span><span class="high"></span></div>
+        </div>
+        <span class="delta"></span><span class="tier"></span>
+      </div>
+      <p class="projected" hidden></p><p class="stat-warning" hidden></p>
+    </article>
+  </template>
+</body>
+</html>
