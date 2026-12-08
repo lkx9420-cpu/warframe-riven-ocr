@@ -6,6 +6,7 @@ import { initOcrEngine, readCardCanvas } from "./ocr.js";
 const $ = id => document.getElementById(id);
 const STORAGE = "warframe-riven-history-v1";
 const units = { percent: "%", meters: "米", seconds: "秒", flat: "", faction_multiplier: "×" };
+const POLARITY_LABEL = { vazarin: "D 极性", madurai: "Y 极性", naramon: "— 极性", unknown: "" };
 
 let metadata = null;
 let statsByTag = {};
@@ -13,6 +14,7 @@ let parser = null;
 let history = [];
 let previewUrl = null;
 let recognizeRunId = 0;
+let lastCardView = null;
 
 function option(text, value) {
   return new Option(text, value);
@@ -30,12 +32,56 @@ function definitions() {
   return (metadata && metadata.stats[$("category").value]) || [];
 }
 
-function rows() {
-  return [...$("stat-list").querySelectorAll(".stat")];
+function editRows() {
+  return [...$("stat-list").querySelectorAll(".stat-edit-row")];
+}
+
+function fmtNum(n, digits = 1) {
+  return Number(n.toFixed(digits)).toString();
+}
+
+function fmtDelta(delta) {
+  const rounded = Number(delta.toFixed(1));
+  return `${rounded >= 0 ? "+" : ""}${rounded}%`;
+}
+
+function positionLabel(percentile) {
+  if (percentile >= 95) return "触顶";
+  if (percentile >= 72) return "高位";
+  if (percentile >= 55) return "中上";
+  if (percentile >= 35) return "中位";
+  if (percentile >= 18) return "中下";
+  if (percentile >= 5) return "低位";
+  return "触底";
+}
+
+function statTheme(stat, pos) {
+  if (stat.placeholder || stat.tag === "__pending_curse__") return "theme-placeholder";
+  if (!stat.positive) return "theme-pink";
+  if (pos === "触顶") return "theme-gold";
+  if (stat.delta_pct != null && stat.delta_pct >= 0) return "theme-cyan";
+  return "theme-pink";
+}
+
+function formatCurrentValue(stat) {
+  if (stat.placeholder || stat.tag === "__pending_curse__") return "待揭示";
+  if (stat.value == null) return "—";
+  if (stat.unit === "faction_multiplier") return "×" + Number(stat.value.toFixed(2));
+  const prefix = stat.value > 0 ? "+" : "";
+  const suffix = stat.unit === "meters" ? "m" : stat.unit === "seconds" ? "s" : "";
+  return prefix + fmtNum(stat.value, 1) + suffix;
+}
+
+function formatRangePair(stat) {
+  if (stat.min_val == null || stat.max_val == null) return "";
+  if (stat.unit === "faction_multiplier") {
+    return `×${stat.min_val.toFixed(2)}-×${stat.max_val.toFixed(2)}`;
+  }
+  return `${fmtNum(stat.min_val, 1)}-${fmtNum(stat.max_val, 1)}`;
 }
 
 function readStats() {
-  return rows().map(row => ({
+  return editRows().map(row => ({
     tag: row.querySelector(".tag").value,
     positive: row.querySelector(".positive").value === "true",
     value: row.dataset.placeholder === "true" ? 0 : numberField(row.querySelector(".value")),
@@ -67,16 +113,7 @@ function updateUnit(row) {
 }
 
 function toggleAdd() {
-  $("add").disabled = !metadata || rows().length >= 12;
-  const empty = $("stat-list").querySelector(".empty");
-  if (rows().length) {
-    empty?.remove();
-  } else if (!empty) {
-    const paragraph = document.createElement("p");
-    paragraph.className = "empty";
-    paragraph.textContent = "上传截图后自动填入词条，也可手动添加。";
-    $("stat-list").append(paragraph);
-  }
+  $("add").disabled = !metadata || editRows().length >= 12;
 }
 
 function appendStat(stat = { tag: "", positive: true, value: null }) {
@@ -117,59 +154,368 @@ function appendStat(stat = { tag: "", positive: true, value: null }) {
   toggleAdd();
 }
 
-function formatNumber(value, unit) {
-  if (unit === "faction_multiplier") return "×" + value.toFixed(2);
-  return Number(value.toFixed(2)).toString() + (units[unit] || "");
-}
-
-function renderGrade(result, recognitionWarnings = []) {
-  const warnings = [...new Set([...recognitionWarnings, ...result.warnings])];
+function renderAnalysisCard(cardView, extraWarnings = []) {
+  lastCardView = cardView;
+  const warnings = [...new Set([...extraWarnings, ...(cardView.warnings || [])])];
   $("warnings").textContent = warnings.join("\n");
   $("warnings").hidden = !warnings.length;
-  rows().forEach((row, index) => {
-    const stat = result.stats[index];
-    const rating = row.querySelector(".rating");
-    rating.hidden = !stat?.grade;
-    row.classList.toggle("has-warning", !!stat?.warning);
-    const warning = row.querySelector(".stat-warning");
-    warning.hidden = !stat?.warning;
-    warning.textContent = stat?.warning || "";
-    const projection = row.querySelector(".projected");
-    projection.hidden = stat?.projected_max_val == null;
-    if (!projection.hidden) {
-      const definition = definitions().find(item => item.tag === stat.tag);
-      const sign = stat.positive !== definition.invert_sign ? 1 : -1;
-      const value = stat.unit === "faction_multiplier"
-        ? 1 + (sign * stat.projected_max_val) / 100
-        : sign * stat.projected_max_val;
-      const prefix = value > 0 && stat.unit !== "faction_multiplier" ? "+" : "";
-      projection.textContent = "满级预计 " + prefix + formatNumber(value, stat.unit);
+
+  const hasContent = Boolean(cardView.weapon_zh || cardView.stats.length);
+  $("copy-image").disabled = !hasContent;
+  $("save-image").disabled = !hasContent;
+
+  $("card-weapon").textContent = cardView.weapon_zh || cardView.riven_name || "未命名紫卡";
+  $("card-weapon-en").textContent = cardView.weapon_en || "";
+
+  const posCount = cardView.stats.filter(s => s.positive).length;
+  const negCount = cardView.stats.length - posCount;
+  const subParts = [];
+  if (cardView.stats.length) subParts.push(`${posCount}正${negCount}负`);
+  if (cardView.mr != null && cardView.mr !== "") subParts.push(`段位 ${cardView.mr}`);
+  if (cardView.rerolls != null && cardView.rerolls !== "") subParts.push(`${cardView.rerolls}洗`);
+  if (cardView.rank != null && cardView.rank < 8) subParts.push(`${cardView.rank}/8级`);
+  $("card-subtitle").textContent = subParts.join(" · ") || "等待识别";
+
+  const catLabel = cardView.category ? CATEGORIES[cardView.category] || cardView.category : "未选大类";
+  $("card-badge-meta").textContent = `${catLabel} · 倾向 ${Number(cardView.disposition).toFixed(2)}`;
+
+  const container = $("analysis-rows");
+  container.replaceChildren();
+
+  if (!cardView.stats.length) {
+    const empty = document.createElement("p");
+    empty.className = "empty analysis-empty";
+    empty.textContent = "上传或粘贴紫卡截图后，将在此展示每条属性的参考区间、位置与偏差。";
+    container.append(empty);
+  } else {
+    for (const stat of cardView.stats) {
+      const isPlaceholder = !!(stat.placeholder || stat.tag === "__pending_curse__");
+      const displayPct = stat.percentile == null
+        ? 50
+        : stat.unit === "faction_multiplier" && !stat.positive
+          ? 100 - stat.percentile
+          : stat.percentile;
+      const clampedPct = Math.max(0, Math.min(100, displayPct));
+      const pos = isPlaceholder ? "待揭示" : stat.percentile != null ? positionLabel(stat.percentile) : "—";
+      const theme = statTheme(stat, pos);
+
+      const row = document.createElement("div");
+      row.className = `analysis-row ${theme}${stat.warning ? " is-warning" : ""}`;
+
+      // Col 1: stat pill
+      const col1 = document.createElement("div");
+      const pill = document.createElement("span");
+      pill.className = "col-stat-pill";
+      pill.textContent = isPlaceholder ? "◆ 待定负面" : stat.name || stat.raw_text || "未识别词条";
+      col1.append(pill);
+
+      // Col 2: current value
+      const col2 = document.createElement("div");
+      col2.className = "col-value";
+      col2.textContent = formatCurrentValue(stat);
+      if (stat.projected_max_val != null) {
+        const def = definitions().find(d => d.tag === stat.tag);
+        const sign = def && stat.positive !== def.invert_sign ? 1 : -1;
+        const maxDisp = stat.unit === "faction_multiplier"
+          ? `×${(1 + (sign * stat.projected_max_val) / 100).toFixed(2)}`
+          : `${sign > 0 ? "+" : ""}${fmtNum(sign * stat.projected_max_val, 1)}`;
+        const proj = document.createElement("small");
+        proj.textContent = `满级 ${maxDisp}`;
+        col2.append(proj);
+      }
+
+      // Col 3: range + bar
+      const col3 = document.createElement("div");
+      col3.className = "col-range";
+      if (!isPlaceholder && stat.min_val != null && stat.max_val != null) {
+        const label = document.createElement("div");
+        label.className = "range-label";
+        label.textContent = formatRangePair(stat);
+        const bar = document.createElement("div");
+        bar.className = "range-bar";
+        bar.setAttribute("role", "img");
+        bar.setAttribute("aria-label", `参考区间 ${label.textContent}`);
+        const fill = document.createElement("div");
+        fill.className = "range-fill";
+        fill.style.width = `${clampedPct}%`;
+        const tick = document.createElement("div");
+        tick.className = "range-mid-tick";
+        const dot = document.createElement("div");
+        dot.className = "range-dot";
+        dot.style.left = `${clampedPct}%`;
+        bar.append(fill, tick, dot);
+        col3.append(label, bar);
+      } else if (isPlaceholder) {
+        const label = document.createElement("div");
+        label.className = "range-label";
+        label.textContent = "拼接预览占位（占 1 负词条槽位）";
+        col3.append(label);
+      }
+      if (stat.warning) {
+        const note = document.createElement("div");
+        note.className = "row-note";
+        note.textContent = stat.warning;
+        col3.append(note);
+      }
+
+      // Col 4: position
+      const col4 = document.createElement("div");
+      col4.className = "col-pos";
+      col4.textContent = pos;
+
+      // Col 5: deviation pill
+      const col5 = document.createElement("div");
+      col5.className = "col-delta";
+      const deltaEl = document.createElement("span");
+      deltaEl.className = "delta-pill";
+      deltaEl.textContent = isPlaceholder
+        ? "待定"
+        : stat.delta_pct != null
+          ? fmtDelta(stat.delta_pct)
+          : "—";
+      col5.append(deltaEl);
+
+      row.append(col1, col2, col3, col4, col5);
+      container.append(row);
     }
-    if (rating.hidden) return;
-    const displayPercentile =
-      stat.unit === "faction_multiplier" && !stat.positive ? 100 - stat.percentile : stat.percentile;
-    const track = row.querySelector(".track");
-    track.querySelector(".marker").style.left = Math.max(0, Math.min(100, displayPercentile)) + "%";
-    const bounds = [stat.min_val, stat.mid, stat.max_val].map(value => formatNumber(value, stat.unit));
-    [".low", ".mid", ".high"].forEach((selector, i) => (row.querySelector(selector).textContent = bounds[i]));
-    track.setAttribute("aria-label", `理论下限 ${bounds[0]}，中值 ${bounds[1]}，上限 ${bounds[2]}`);
-    row.querySelector(".delta").textContent = (stat.delta_pct >= 0 ? "+" : "") + stat.delta_pct.toFixed(1) + "%";
-    row.querySelector(".delta").title = "相对理论中值偏差";
-    row.querySelector(".tier").textContent = stat.grade;
-    row.querySelector(".tier").dataset.grade = stat.grade;
+  }
+
+  // Footer summary line matching reference card
+  const positives = cardView.stats.filter(s => s.positive).map(s => s.name || s.raw_text).filter(Boolean);
+  const negatives = cardView.stats
+    .filter(s => !s.positive)
+    .map(s => (s.placeholder ? "待定负面" : s.name || s.raw_text))
+    .filter(Boolean);
+  const footParts = [];
+  if (positives.length) footParts.push(`正向: ${positives.join(" / ")}`);
+  if (negatives.length) footParts.push(`负向: ${negatives.join(" / ")}`);
+  if (cardView.polarity && POLARITY_LABEL[cardView.polarity]) footParts.push(POLARITY_LABEL[cardView.polarity]);
+  if (cardView.riven_name) footParts.push(cardView.riven_name);
+  $("card-summary").textContent = footParts.join("   ") || "支持普通紫卡与更新 44 拼接紫卡";
+}
+
+function drawRoundedRect(ctx, x, y, w, h, r) {
+  ctx.beginPath();
+  ctx.roundRect(x, y, w, h, r);
+  ctx.closePath();
+}
+
+function exportAnalysisCanvas(cardView) {
+  const scale = 2;
+  const W = 960;
+  const rowH = 74;
+  const headerH = 148;
+  const tableHeadH = 44;
+  const rowsH = Math.max(1, cardView.stats.length) * rowH;
+  const footerH = 60;
+  const H = headerH + tableHeadH + rowsH + footerH + 16;
+
+  const canvas = document.createElement("canvas");
+  canvas.width = W * scale;
+  canvas.height = H * scale;
+  const ctx = canvas.getContext("2d");
+  ctx.scale(scale, scale);
+
+  // Background
+  const bg = ctx.createLinearGradient(0, 0, W, H);
+  bg.addColorStop(0, "#161128");
+  bg.addColorStop(0.55, "#110d1e");
+  bg.addColorStop(1, "#0f1424");
+  ctx.fillStyle = bg;
+  ctx.fillRect(0, 0, W, H);
+
+  const glow = ctx.createRadialGradient(W * 0.9, H * 0.12, 10, W * 0.9, H * 0.12, 340);
+  glow.addColorStop(0, "rgba(32, 138, 164, 0.24)");
+  glow.addColorStop(1, "rgba(32, 138, 164, 0)");
+  ctx.fillStyle = glow;
+  ctx.fillRect(0, 0, W, H);
+
+  // Top bar gradient
+  const topGrad = ctx.createLinearGradient(0, 0, W, 0);
+  topGrad.addColorStop(0, "#ff3fa4");
+  topGrad.addColorStop(0.5, "#a855f7");
+  topGrad.addColorStop(1, "#38bdf8");
+  ctx.fillStyle = topGrad;
+  ctx.fillRect(0, 0, W, 4);
+
+  // Header left
+  const font = '"Microsoft YaHei", "Segoe UI", sans-serif';
+  ctx.fillStyle = "#a99bc4";
+  ctx.font = `500 15px ${font}`;
+  ctx.fillText("紫卡分析", 32, 42);
+
+  ctx.fillStyle = "#ffffff";
+  ctx.font = `800 38px ${font}`;
+  ctx.fillText(cardView.weapon_zh || cardView.riven_name || "紫卡", 32, 88);
+
+  const posCount = cardView.stats.filter(s => s.positive).length;
+  const negCount = cardView.stats.length - posCount;
+  const subParts = [];
+  if (cardView.stats.length) subParts.push(`${posCount}正${negCount}负`);
+  if (cardView.mr != null && cardView.mr !== "") subParts.push(`段位 ${cardView.mr}`);
+  if (cardView.rerolls != null && cardView.rerolls !== "") subParts.push(`${cardView.rerolls}洗`);
+  ctx.fillStyle = "#d0c7e3";
+  ctx.font = `600 17px ${font}`;
+  ctx.fillText(subParts.join(" · "), 32, 122);
+
+  // Header right badge
+  drawRoundedRect(ctx, W - 270, 26, 238, 76, 12);
+  ctx.fillStyle = "rgba(15, 22, 38, 0.8)";
+  ctx.fill();
+  ctx.strokeStyle = "rgba(90, 116, 152, 0.45)";
+  ctx.lineWidth = 1;
+  ctx.stroke();
+  ctx.fillStyle = "#34e0f8";
+  ctx.fillRect(W - 252, 42, 3.5, 44);
+  ctx.fillStyle = "#e6f3fa";
+  ctx.font = `700 17px ${font}`;
+  ctx.fillText("紫卡鉴定台", W - 236, 61);
+  const catLabel = cardView.category ? CATEGORIES[cardView.category] || cardView.category : "";
+  ctx.fillStyle = "#b8cde0";
+  ctx.font = `500 14px ${font}`;
+  ctx.fillText(`${catLabel} · 倾向 ${Number(cardView.disposition).toFixed(2)}`, W - 236, 84);
+
+  // Table container
+  const tx = 28, ty = headerH, tw = W - 56, th = tableHeadH + rowsH;
+  drawRoundedRect(ctx, tx, ty, tw, th, 14);
+  ctx.fillStyle = "rgba(22, 16, 40, 0.88)";
+  ctx.fill();
+  ctx.strokeStyle = "rgba(86, 65, 132, 0.55)";
+  ctx.stroke();
+
+  // Table header
+  ctx.fillStyle = "#8f83ad";
+  ctx.font = `600 14px ${font}`;
+  const cols = [tx + 24, tx + 275, tx + 425, tx + 685, tx + 810];
+  ctx.fillText("词条", cols[0], ty + 28);
+  ctx.fillText("当前值", cols[1], ty + 28);
+  ctx.fillText("参考区间", cols[2], ty + 28);
+  ctx.textAlign = "center";
+  ctx.fillText("位置", cols[3], ty + 28);
+  ctx.fillText("偏差", cols[4], ty + 28);
+  ctx.textAlign = "left";
+
+  ctx.strokeStyle = "rgba(86, 65, 132, 0.35)";
+  ctx.beginPath();
+  ctx.moveTo(tx, ty + tableHeadH);
+  ctx.lineTo(tx + tw, ty + tableHeadH);
+  ctx.stroke();
+
+  // Rows
+  cardView.stats.forEach((stat, idx) => {
+    const ry = ty + tableHeadH + idx * rowH;
+    if (idx > 0) {
+      ctx.strokeStyle = "rgba(86, 65, 132, 0.25)";
+      ctx.beginPath();
+      ctx.moveTo(tx + 16, ry);
+      ctx.lineTo(tx + tw - 16, ry);
+      ctx.stroke();
+    }
+    const isPlaceholder = !!(stat.placeholder || stat.tag === "__pending_curse__");
+    const pos = isPlaceholder ? "待揭示" : stat.percentile != null ? positionLabel(stat.percentile) : "—";
+    const theme = statTheme(stat, pos);
+    const colors = {
+      "theme-gold": { main: "#ffd84d", bar: "#facc15", pillBg: "rgba(112, 86, 18, 0.82)", pillTxt: "#ffe055" },
+      "theme-cyan": { main: "#ffffff", bar: "#2dd4f7", pillBg: "rgba(24, 66, 102, 0.82)", pillTxt: "#4bd4ff" },
+      "theme-pink": { main: "#ffffff", bar: "#f44b9a", pillBg: "rgba(102, 24, 74, 0.82)", pillTxt: "#ff69b4" },
+      "theme-placeholder": { main: "#7ee7f8", bar: "#34d8f2", pillBg: "rgba(20, 62, 86, 0.6)", pillTxt: "#7ee7f8" },
+    }[theme];
+
+    // Stat pill
+    drawRoundedRect(ctx, cols[0], ry + 18, 215, 38, 9);
+    ctx.fillStyle = "rgba(44, 30, 74, 0.9)";
+    ctx.fill();
+    ctx.strokeStyle = theme === "theme-gold" ? "rgba(250, 204, 21, 0.4)" : "rgba(114, 83, 173, 0.55)";
+    ctx.stroke();
+    ctx.fillStyle = theme === "theme-gold" ? "#ffd84d" : "#ede6fa";
+    ctx.font = `700 16px ${font}`;
+    ctx.textAlign = "center";
+    ctx.fillText(isPlaceholder ? "◆ 待定负面" : stat.name || stat.raw_text || "未识别", cols[0] + 107.5, ry + 43);
+
+    // Value
+    ctx.textAlign = "left";
+    ctx.fillStyle = colors.main;
+    ctx.font = `800 25px ${font}`;
+    ctx.fillText(formatCurrentValue(stat), cols[1], ry + 46);
+
+    // Range bar
+    if (!isPlaceholder && stat.min_val != null && stat.max_val != null) {
+      ctx.fillStyle = "#9b91b8";
+      ctx.font = `500 14px ${font}`;
+      ctx.fillText(formatRangePair(stat), cols[2], ry + 28);
+      const bx = cols[2], by = ry + 42, bw = 200, bh = 6;
+      const pct = Math.max(0, Math.min(100, stat.unit === "faction_multiplier" && !stat.positive ? 100 - stat.percentile : stat.percentile));
+      drawRoundedRect(ctx, bx, by, bw, bh, 3);
+      ctx.fillStyle = "rgba(74, 58, 110, 0.7)";
+      ctx.fill();
+      drawRoundedRect(ctx, bx, by, (bw * pct) / 100, bh, 3);
+      ctx.fillStyle = colors.bar;
+      ctx.fill();
+      ctx.fillStyle = "rgba(255,255,255,0.75)";
+      ctx.fillRect(bx + bw / 2 - 0.75, by - 4, 1.5, bh + 8);
+      ctx.beginPath();
+      ctx.arc(bx + (bw * pct) / 100, by + bh / 2, 6, 0, Math.PI * 2);
+      ctx.fillStyle = colors.bar;
+      ctx.fill();
+    } else if (isPlaceholder) {
+      ctx.fillStyle = "#9b91b8";
+      ctx.font = `500 14px ${font}`;
+      ctx.fillText("占 1 负词条槽位", cols[2], ry + 42);
+    }
+
+    // Position
+    ctx.textAlign = "center";
+    ctx.fillStyle = theme === "theme-gold" ? "#ffd84d" : "#bfb5d6";
+    ctx.font = `700 16px ${font}`;
+    ctx.fillText(pos, cols[3], ry + 43);
+
+    // Delta pill
+    drawRoundedRect(ctx, cols[4] - 44, ry + 19, 88, 36, 8);
+    ctx.fillStyle = colors.pillBg;
+    ctx.fill();
+    ctx.fillStyle = colors.pillTxt;
+    ctx.font = `700 15px ${font}`;
+    ctx.fillText(isPlaceholder ? "待定" : stat.delta_pct != null ? fmtDelta(stat.delta_pct) : "—", cols[4], ry + 43);
+    ctx.textAlign = "left";
   });
+
+  // Footer summary
+  ctx.fillStyle = "#9e93b8";
+  ctx.font = `500 14px ${font}`;
+  ctx.fillText($("card-summary").textContent, 32, H - 24);
+
+  return canvas;
 }
 
 function runGradeNow() {
   if (!metadata) return;
   const stats = readStats();
   const disposition = numberField($("disposition"));
-  if (stats.some(stat => !stat.placeholder && stat.value === null) || disposition === null || !$("disposition").validity.valid) {
-    renderGrade({ stats: [], warnings: ["请填写有效的倾向系数与词条数值。"] });
+  if (
+    stats.some(stat => !stat.placeholder && stat.value === null) ||
+    disposition === null ||
+    !$("disposition").validity.valid
+  ) {
+    renderAnalysisCard(
+      {
+        weapon_zh: $("weapon").value.trim(),
+        weapon_en: $("card-weapon-en").textContent,
+        riven_name: $("riven-name").value.trim(),
+        category: $("category").value || null,
+        polarity: $("polarity").value,
+        rank: $("rank").value === "" ? null : Number($("rank").value),
+        mr: $("mr").value === "" ? null : Number($("mr").value),
+        rerolls: $("rerolls").value === "" ? null : Number($("rerolls").value),
+        disposition: disposition || DEFAULT_DISPOSITION,
+        stats: [],
+        warnings: ["请填写有效的倾向系数与词条数值。"],
+      },
+      []
+    );
     return;
   }
   const rank = $("rank").value;
-  const result = gradeCard(
+  const graded = gradeCard(
     {
       category: $("category").value || null,
       rank: rank === "" ? null : Number(rank),
@@ -178,12 +524,19 @@ function runGradeNow() {
     },
     statsByTag
   );
-  renderGrade(result);
+  renderAnalysisCard({
+    ...graded,
+    weapon_zh: $("weapon").value.trim(),
+    weapon_en: $("card-weapon-en").textContent,
+    riven_name: $("riven-name").value.trim(),
+    polarity: $("polarity").value,
+    mr: $("mr").value === "" ? null : Number($("mr").value),
+    rerolls: $("rerolls").value === "" ? null : Number($("rerolls").value),
+  });
 }
 
 function displayCard(card) {
   $("weapon").value = card.weapon_zh || "";
-  $("weapon-en").textContent = card.weapon_en || "";
   $("riven-name").value = card.riven_name || "";
   $("category").value = card.category || "";
   $("polarity").value = card.polarity || "unknown";
@@ -194,7 +547,7 @@ function displayCard(card) {
   $("stat-list").replaceChildren();
   card.stats.forEach(appendStat);
   toggleAdd();
-  renderGrade(card);
+  renderAnalysisCard(card);
 }
 
 function showPreview(url) {
@@ -269,7 +622,9 @@ function renderHistory() {
     const date = document.createElement("small");
     date.textContent = new Date(entry.date).toLocaleString();
     const summary = document.createElement("small");
-    summary.textContent = entry.card.stats.map(s => [s.name, s.grade].filter(Boolean).join(" ")).join(" · ");
+    summary.textContent = entry.card.stats
+      .map(s => (s.placeholder ? "待定负面" : [s.name, s.delta_pct != null ? fmtDelta(s.delta_pct) : ""].filter(Boolean).join(" ")))
+      .join(" · ");
     content.append(title, date, summary);
     open.append(content);
     open.type = "button";
@@ -356,8 +711,8 @@ async function recognize(file) {
     $("engine-badge").textContent = "浏览器本地识别 · 已就绪";
     message(
       card.stats.length
-        ? "识别完成 · 可在右侧修正结果"
-        : "未找到词条 · 请换一张清晰的卡面截图或手动添加"
+        ? "识别完成 · 点「修正参数」可微调，或一键复制分析图"
+        : "未找到词条 · 请换一张清晰的卡面截图或点「修正参数」手动添加"
     );
     if (!card.weapon && !card.stats.length) return;
     const thumbnail = await makeThumbnail(file).catch(() => "");
@@ -374,7 +729,7 @@ async function recognize(file) {
 }
 
 function updateCategory() {
-  rows().forEach(row => updateTagOptions(row, row.querySelector(".tag").value));
+  editRows().forEach(row => updateTagOptions(row, row.querySelector(".tag").value));
   runGradeNow();
 }
 
@@ -439,7 +794,7 @@ async function init() {
     const weapon = metadata.weapons.find(item =>
       [item.zh, item.en, ...(item.aliases || [])].some(name => name.toLowerCase() === search)
     );
-    $("weapon-en").textContent = weapon?.en || "";
+    $("card-weapon-en").textContent = weapon?.en || "";
     if (weapon) {
       $("weapon").value = weapon.zh;
       $("category").value = weapon.category;
@@ -455,11 +810,46 @@ async function init() {
     appendStat();
     runGradeNow();
   };
+  $("toggle-editor").onclick = () => {
+    const panel = $("editor-panel");
+    const open = panel.hidden;
+    panel.hidden = !open;
+    $("toggle-editor").setAttribute("aria-expanded", String(open));
+    $("toggle-editor").textContent = open ? "收起参数" : "修正参数";
+  };
+  $("copy-image").onclick = async () => {
+    if (!lastCardView) return;
+    const canvas = exportAnalysisCanvas(lastCardView);
+    canvas.toBlob(async blob => {
+      if (!blob) return;
+      try {
+        await navigator.clipboard.write([new ClipboardItem({ "image/png": blob })]);
+        message("分析卡片图片已复制到剪贴板！");
+      } catch {
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = `${lastCardView.weapon_zh || "riven"}-分析.png`;
+        a.click();
+        message("浏览器不支持直接写入图片剪贴板，已自动下载 PNG。");
+      }
+    }, "image/png");
+  };
+  $("save-image").onclick = () => {
+    if (!lastCardView) return;
+    const canvas = exportAnalysisCanvas(lastCardView);
+    const a = document.createElement("a");
+    a.href = canvas.toDataURL("image/png");
+    a.download = `${lastCardView.weapon_zh || "riven"}-分析.png`;
+    a.click();
+    message("已保存分析图 PNG。");
+  };
+
   $("clear").onclick = () => {
     if (!window.confirm("清空所有本地识别历史？")) return;
     history = [];
     saveHistory();
   };
+  $("upload-btn").onclick = () => $("file").click();
   $("drop").onclick = () => $("file").click();
   $("file").onchange = () => {
     recognize($("file").files[0]);
@@ -486,7 +876,6 @@ async function init() {
   toggleAdd();
   renderHistory();
 
-  // Warm OCR engine in background so the first paste is instant.
   initOcrEngine(statusText => {
     if (!recognizeRunId) $("engine-badge").textContent = statusText;
   })

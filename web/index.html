@@ -10,65 +10,113 @@
 </head>
 <body>
   <header class="masthead">
-    <div class="brand"><span class="emblem" aria-hidden="true">◇</span> WARFRAME</div>
-    <span id="engine-badge" class="online">浏览器本地识别</span>
-  </header>
-  <main>
-    <div class="intro">
-      <h1>紫卡鉴定台</h1>
-      <p>纯浏览器离线识别简体中文紫卡截图（含更新 44 拼接词条），图片不上传服务器。</p>
+    <div class="brand"><span class="emblem" aria-hidden="true">◇</span> WARFRAME 紫卡鉴定台</div>
+    <div class="masthead-right">
+      <kbd>Ctrl + V 粘贴截图</kbd>
+      <span id="engine-badge" class="online">浏览器本地识别</span>
     </div>
+  </header>
+
+  <main>
     <div class="workspace">
       <section class="panel capture" aria-labelledby="capture-title">
-        <div class="section-head"><h2 id="capture-title">卡面截图</h2><kbd>Ctrl + V</kbd></div>
+        <div class="section-head">
+          <h2 id="capture-title">卡面截图</h2>
+          <button id="upload-btn" type="button" class="button">选择图片</button>
+        </div>
         <input id="file" type="file" accept="image/*" hidden>
         <button id="drop" class="drop" type="button">
           <img id="preview" alt="当前紫卡截图" hidden>
-          <span id="drop-copy"><span class="upload-icon" aria-hidden="true">↑</span><strong>点击上传或拖入截图</strong><small>也可直接粘贴剪贴板图片</small></span>
+          <span id="drop-copy">
+            <span class="upload-icon" aria-hidden="true">↑</span>
+            <strong>点击上传或拖入截图</strong>
+            <small>直接 Ctrl+V 粘贴 · 本地离线识别</small>
+          </span>
         </button>
         <p id="status" class="status" role="status" aria-live="polite"></p>
       </section>
-      <section class="panel details" aria-labelledby="details-title">
-        <div class="section-head"><h2 id="details-title">卡面信息</h2><span id="weapon-en"></span></div>
-        <div class="fields">
-          <label>武器<input id="weapon" list="weapon-list" placeholder="输入中文或英文武器名" autocomplete="off"><datalist id="weapon-list"></datalist></label>
-          <label>紫卡全称<input id="riven-name" placeholder="识别后自动填入"></label>
-          <label>武器大类<select id="category"></select></label>
-          <label>极性<select id="polarity"><option value="unknown">未知</option><option value="madurai">Y · Madurai</option><option value="vazarin">D · Vazarin</option><option value="naramon">— · Naramon</option></select></label>
-          <label>等级<select id="rank"></select></label>
-          <label>段位<input id="mr" type="number" min="0" step="1"></label>
-          <label>循环次数<input id="rerolls" type="number" min="0" step="1"></label>
-          <label>倾向系数<input id="disposition" type="number" min="0.01" max="100" step="0.01" value="1.20"></label>
-        </div>
-        <div class="section-head stat-head">
-          <h2>词条评级</h2><button id="add" type="button" class="button">＋ 添加词条</button>
-        </div>
-        <div id="warnings" class="warnings" aria-live="polite" hidden></div>
-        <div id="stat-list"></div>
+
+      <section class="result-column">
+        <!-- 主输出：模仿专业紫卡分析卡片 -->
+        <article id="analysis-card" class="analysis-card" aria-label="紫卡分析结果">
+          <div class="card-top-bar" aria-hidden="true"></div>
+          <div class="card-header">
+            <div class="card-title-group">
+              <div class="card-eyebrow">紫卡分析</div>
+              <div class="card-weapon-row">
+                <h1 id="card-weapon" class="card-weapon">等待识别</h1>
+                <span id="card-weapon-en" class="card-weapon-en"></span>
+              </div>
+              <div id="card-subtitle" class="card-subtitle">粘贴或上传简体中文紫卡截图自动生成分析</div>
+            </div>
+            <div class="card-badge-box">
+              <div class="card-badge-accent" aria-hidden="true"></div>
+              <div class="card-badge-body">
+                <div class="card-badge-title">紫卡鉴定台</div>
+                <div id="card-badge-meta" class="card-badge-sub">4星倾向 · 1.20</div>
+              </div>
+            </div>
+          </div>
+
+          <div id="warnings" class="warnings" aria-live="polite" hidden></div>
+
+          <div class="analysis-table-wrap">
+            <div class="analysis-table-head">
+              <span>词条</span>
+              <span>当前值</span>
+              <span>参考区间</span>
+              <span>位置</span>
+              <span>偏差</span>
+            </div>
+            <div id="analysis-rows" class="analysis-rows">
+              <p class="empty analysis-empty">上传或粘贴紫卡截图后，将在此展示每条属性的参考区间、位置与偏差。</p>
+            </div>
+          </div>
+
+          <div class="card-footer">
+            <div id="card-summary" class="card-summary">支持普通紫卡与更新 44 拼接紫卡 · 图片完全在浏览器本地处理</div>
+            <div class="card-actions">
+              <button id="copy-image" type="button" class="button accent-btn" disabled>复制分析图</button>
+              <button id="save-image" type="button" class="button" disabled>保存 PNG</button>
+              <button id="toggle-editor" type="button" class="button" aria-expanded="false">修正参数</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 可折叠微调区：保留全部手动修正能力 -->
+        <section id="editor-panel" class="panel editor-panel" hidden aria-labelledby="editor-title">
+          <div class="section-head">
+            <h2 id="editor-title">参数修正（实时刷新上方分析卡）</h2>
+            <button id="add" type="button" class="button">＋ 添加词条</button>
+          </div>
+          <div class="fields">
+            <label>武器<input id="weapon" list="weapon-list" placeholder="输入中文或英文武器名" autocomplete="off"><datalist id="weapon-list"></datalist></label>
+            <label>紫卡全称<input id="riven-name" placeholder="识别后自动填入"></label>
+            <label>武器大类<select id="category"></select></label>
+            <label>极性<select id="polarity"><option value="unknown">未知</option><option value="madurai">Y · Madurai</option><option value="vazarin">D · Vazarin</option><option value="naramon">— · Naramon</option></select></label>
+            <label>等级<select id="rank"></select></label>
+            <label>段位<input id="mr" type="number" min="0" step="1"></label>
+            <label>循环次数<input id="rerolls" type="number" min="0" step="1"></label>
+            <label>倾向系数<input id="disposition" type="number" min="0.01" max="100" step="0.01" value="1.20"></label>
+          </div>
+          <div id="stat-list" class="editor-stat-list"></div>
+        </section>
       </section>
     </div>
+
     <section class="panel history">
       <div class="section-head"><h2>识别历史</h2><button id="clear" type="button" class="button">清空历史</button></div>
       <div id="history-list"></div>
     </section>
   </main>
+
   <template id="stat-template">
-    <article class="stat">
-      <div class="stat-inputs">
-        <select class="tag" aria-label="词条类型"></select>
-        <select class="positive" aria-label="词条正负"><option value="true">正面</option><option value="false">负面</option></select>
-        <label class="value-wrap"><input class="value" type="number" step="any" aria-label="卡面数值"><span class="unit"></span></label>
-        <button class="remove icon-button" type="button" aria-label="删除词条">×</button>
-      </div>
-      <div class="rating" hidden>
-        <div>
-          <div class="track" role="img"><span class="marker"></span></div>
-          <div class="bounds"><span class="low"></span><span class="mid"></span><span class="high"></span></div>
-        </div>
-        <span class="delta"></span><span class="tier"></span>
-      </div>
-      <p class="projected" hidden></p><p class="stat-warning" hidden></p>
-    </article>
+    <div class="stat-edit-row">
+      <select class="tag" aria-label="词条类型"></select>
+      <select class="positive" aria-label="词条正负"><option value="true">正面</option><option value="false">负面</option></select>
+      <label class="value-wrap"><input class="value" type="number" step="any" aria-label="卡面数值"><span class="unit"></span></label>
+      <button class="remove icon-button" type="button" aria-label="删除词条">×</button>
+    </div>
   </template>
 </body>
 </html>
