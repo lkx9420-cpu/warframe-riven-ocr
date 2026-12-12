@@ -188,13 +188,18 @@ def main():
             live_mod = live_by_unique.get(f"/Lotus/Upgrades/Mods/Randomized/{prefix}RandomModRare")
             if not live_mod:
                 continue
-            existing_tags = {s["tag"] for s in stats[category]}
+            existing_by_tag = {s["tag"]: s for s in stats[category]}
             for entry in live_mod.get("upgradeEntries", []):
                 tag = entry["tag"]
-                if tag in existing_tags:
-                    continue
                 raw = Decimal(str(entry["upgradeValues"][0]["value"]))
                 loc = entry["upgradeValues"][0].get("locTag", "")
+                if tag in existing_by_tag:
+                    cur = existing_by_tag[tag]
+                    if abs(float(raw) - cur["export_value"]) > 1e-6:
+                        base = abs(raw) * 9 * (10 if tag in UNITS else 1000)
+                        cur["export_value"] = float(raw)
+                        cur["base_r8"] = float(round(base, 4))
+                    continue
                 if "FactionDamage" in tag:
                     translated, faction = FACTIONS[tag.split("FactionDamage")[1]]
                     name_zh = f"对{translated}的伤害"
@@ -208,19 +213,20 @@ def main():
                 else:
                     raise ValueError(f"Unmapped live Update 44 stat tag: {tag} ({loc})")
                 base = abs(raw) * 9 * (10 if tag in UNITS else 1000)
-                stats[category].append({
+                record = {
                     "tag": tag, "zh": name_zh, "en": name_en, "aliases": aliases,
                     "unit": unit, "base_r8": float(round(base, 4)), "loc_tag": loc, "export_value": float(raw),
                     "invert_sign": tag == "WeaponRecoilReductionMod",
                     "can_be_buff": can_be_buff, "can_be_curse": can_be_curse,
-                })
-                existing_tags.add(tag)
+                }
+                stats[category].append(record)
+                existing_by_tag[tag] = record
     weapon_records = build_weapons(mods, weapons, zh, en)
-    output = ROOT / "data"
-    output.mkdir(exist_ok=True)
-    for name, records in (("riven_stats.json", stats), ("weapons.json", weapon_records)):
-        (output / name).write_text(json.dumps(records, ensure_ascii=False, indent=2) + "\n",
-                                   encoding="utf-8")
+    for out_dir in (ROOT / "data", ROOT / "web" / "data"):
+        out_dir.mkdir(parents=True, exist_ok=True)
+        for name, records in (("riven_stats.json", stats), ("weapons.json", weapon_records)):
+            (out_dir / name).write_text(json.dumps(records, ensure_ascii=False, indent=2) + "\n",
+                                        encoding="utf-8")
     print(f"Generated {sum(map(len, stats.values()))} stat entries and {len(weapon_records)} weapon families.")
 
 

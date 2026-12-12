@@ -76,3 +76,19 @@ def test_export_units_and_companion_categories():
     for name, category in [("Verglas", "rifle"), ("Sweeper", "shotgun"),
                            ("Catchmoon", "kitgun"), ("Balla", "zaw"), ("Imperator", "archgun")]:
         assert weapons[name].category == category
+
+
+def test_updated_180_ips_base_akarius_2p1n():
+    for cat in STATS:
+        for tag in ("WeaponImpactDamageMod", "WeaponArmorPiercingDamageMod", "WeaponSlashDamageMod"):
+            assert STATS_BY_TAG[cat][tag]["base_r8"] == pytest.approx(180.0)
+    stats = [
+        StatInput(tag="WeaponFireIterationsMod", value=163.6, positive=True),
+        StatInput(tag="WeaponAmmoEfficiency", value=71.3, positive=True),
+        StatInput(tag="WeaponImpactDamageMod", value=-96.4, positive=False),
+    ]
+    result = grade_card(GradeRequest(category="pistol", rank=8, disposition=1.20, stats=stats))
+    assert all(not s.out_of_range for s in result.stats)
+    impact = result.stats[2]
+    assert (impact.min_val, impact.max_val) == (pytest.approx(96.228), pytest.approx(117.612))
+    assert impact.delta_pct == pytest.approx(-9.839, abs=0.05)

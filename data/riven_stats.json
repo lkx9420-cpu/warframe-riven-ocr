@@ -8,9 +8,9 @@
         "穿刺"
       ],
       "unit": "percent",
-      "base_r8": 119.97,
+      "base_r8": 180.0,
       "loc_tag": "/Lotus/Language/Upgrades/WeaponPunctureDamage",
-      "export_value": 0.01333,
+      "export_value": 0.02,
       "invert_sign": false,
       "can_be_buff": true,
       "can_be_curse": true
@@ -107,9 +107,9 @@
         "冲击"
       ],
       "unit": "percent",
-      "base_r8": 119.997,
+      "base_r8": 180.0,
       "loc_tag": "/Lotus/Language/Upgrades/WeaponImpactDamage",
-      "export_value": 0.013333,
+      "export_value": 0.02,
       "invert_sign": false,
       "can_be_buff": true,
       "can_be_curse": true
@@ -135,9 +135,9 @@
         "切割"
       ],
       "unit": "percent",
-      "base_r8": 119.997,
+      "base_r8": 180.0,
       "loc_tag": "/Lotus/Language/Upgrades/WeaponSlashDamage",
-      "export_value": 0.013333,
+      "export_value": 0.02,
       "invert_sign": false,
       "can_be_buff": true,
       "can_be_curse": true
@@ -567,9 +567,9 @@
         "穿刺"
       ],
       "unit": "percent",
-      "base_r8": 119.97,
+      "base_r8": 180.0,
       "loc_tag": "/Lotus/Language/Upgrades/WeaponPunctureDamage",
-      "export_value": 0.01333,
+      "export_value": 0.02,
       "invert_sign": false,
       "can_be_buff": true,
       "can_be_curse": true
@@ -666,9 +666,9 @@
         "冲击"
       ],
       "unit": "percent",
-      "base_r8": 119.997,
+      "base_r8": 180.0,
       "loc_tag": "/Lotus/Language/Upgrades/WeaponImpactDamage",
-      "export_value": 0.013333,
+      "export_value": 0.02,
       "invert_sign": false,
       "can_be_buff": true,
       "can_be_curse": true
@@ -694,9 +694,9 @@
         "切割"
       ],
       "unit": "percent",
-      "base_r8": 119.997,
+      "base_r8": 180.0,
       "loc_tag": "/Lotus/Language/Upgrades/WeaponSlashDamage",
-      "export_value": 0.013333,
+      "export_value": 0.02,
       "invert_sign": false,
       "can_be_buff": true,
       "can_be_curse": true
@@ -1126,9 +1126,9 @@
         "穿刺"
       ],
       "unit": "percent",
-      "base_r8": 119.97,
+      "base_r8": 180.0,
       "loc_tag": "/Lotus/Language/Upgrades/WeaponPunctureDamage",
-      "export_value": 0.01333,
+      "export_value": 0.02,
       "invert_sign": false,
       "can_be_buff": true,
       "can_be_curse": true
@@ -1225,9 +1225,9 @@
         "冲击"
       ],
       "unit": "percent",
-      "base_r8": 119.997,
+      "base_r8": 180.0,
       "loc_tag": "/Lotus/Language/Upgrades/WeaponImpactDamage",
-      "export_value": 0.013333,
+      "export_value": 0.02,
       "invert_sign": false,
       "can_be_buff": true,
       "can_be_curse": true
@@ -1253,9 +1253,9 @@
         "切割"
       ],
       "unit": "percent",
-      "base_r8": 119.997,
+      "base_r8": 180.0,
       "loc_tag": "/Lotus/Language/Upgrades/WeaponSlashDamage",
-      "export_value": 0.013333,
+      "export_value": 0.02,
       "invert_sign": false,
       "can_be_buff": true,
       "can_be_curse": true
@@ -1698,9 +1698,9 @@
         "穿刺"
       ],
       "unit": "percent",
-      "base_r8": 119.7,
+      "base_r8": 180.0,
       "loc_tag": "/Lotus/Language/Upgrades/WeaponPunctureDamage",
-      "export_value": 0.0133,
+      "export_value": 0.02,
       "invert_sign": false,
       "can_be_buff": true,
       "can_be_curse": true
@@ -1713,9 +1713,9 @@
         "冲击"
       ],
       "unit": "percent",
-      "base_r8": 119.7,
+      "base_r8": 180.0,
       "loc_tag": "/Lotus/Language/Upgrades/WeaponImpactDamage",
-      "export_value": 0.0133,
+      "export_value": 0.02,
       "invert_sign": false,
       "can_be_buff": true,
       "can_be_curse": true
@@ -1728,9 +1728,9 @@
         "切割"
       ],
       "unit": "percent",
-      "base_r8": 119.7,
+      "base_r8": 180.0,
       "loc_tag": "/Lotus/Language/Upgrades/WeaponSlashDamage",
-      "export_value": 0.0133,
+      "export_value": 0.02,
       "invert_sign": false,
       "can_be_buff": true,
       "can_be_curse": true
@@ -2247,9 +2247,9 @@
         "穿刺"
       ],
       "unit": "percent",
-      "base_r8": 119.97,
+      "base_r8": 180.0,
       "loc_tag": "/Lotus/Language/Upgrades/WeaponPunctureDamage",
-      "export_value": 0.01333,
+      "export_value": 0.02,
       "invert_sign": false,
       "can_be_buff": true,
       "can_be_curse": true
@@ -2346,9 +2346,9 @@
         "冲击"
       ],
       "unit": "percent",
-      "base_r8": 119.997,
+      "base_r8": 180.0,
       "loc_tag": "/Lotus/Language/Upgrades/WeaponImpactDamage",
-      "export_value": 0.013333,
+      "export_value": 0.02,
       "invert_sign": false,
       "can_be_buff": true,
       "can_be_curse": true
@@ -2374,9 +2374,9 @@
         "切割"
       ],
       "unit": "percent",
-      "base_r8": 119.997,
+      "base_r8": 180.0,
       "loc_tag": "/Lotus/Language/Upgrades/WeaponSlashDamage",
-      "export_value": 0.013333,
+      "export_value": 0.02,
       "invert_sign": false,
       "can_be_buff": true,
       "can_be_curse": true
@@ -2819,9 +2819,9 @@
         "穿刺"
       ],
       "unit": "percent",
-      "base_r8": 119.7,
+      "base_r8": 180.0,
       "loc_tag": "/Lotus/Language/Upgrades/WeaponPunctureDamage",
-      "export_value": 0.0133,
+      "export_value": 0.02,
       "invert_sign": false,
       "can_be_buff": true,
       "can_be_curse": true
@@ -2834,9 +2834,9 @@
         "冲击"
       ],
       "unit": "percent",
-      "base_r8": 119.7,
+      "base_r8": 180.0,
       "loc_tag": "/Lotus/Language/Upgrades/WeaponImpactDamage",
-      "export_value": 0.0133,
+      "export_value": 0.02,
       "invert_sign": false,
       "can_be_buff": true,
       "can_be_curse": true
@@ -2849,9 +2849,9 @@
         "切割"
       ],
       "unit": "percent",
-      "base_r8": 119.7,
+      "base_r8": 180.0,
       "loc_tag": "/Lotus/Language/Upgrades/WeaponSlashDamage",
-      "export_value": 0.0133,
+      "export_value": 0.02,
       "invert_sign": false,
       "can_be_buff": true,
       "can_be_curse": true
@@ -3368,9 +3368,9 @@
         "穿刺"
       ],
       "unit": "percent",
-      "base_r8": 90.0,
+      "base_r8": 180.0,
       "loc_tag": "/Lotus/Language/Upgrades/WeaponPunctureDamage",
-      "export_value": 0.01,
+      "export_value": 0.02,
       "invert_sign": false,
       "can_be_buff": true,
       "can_be_curse": true
@@ -3467,9 +3467,9 @@
         "冲击"
       ],
       "unit": "percent",
-      "base_r8": 90.0,
+      "base_r8": 180.0,
       "loc_tag": "/Lotus/Language/Upgrades/WeaponImpactDamage",
-      "export_value": 0.01,
+      "export_value": 0.02,
       "invert_sign": false,
       "can_be_buff": true,
       "can_be_curse": true
@@ -3495,9 +3495,9 @@
         "切割"
       ],
       "unit": "percent",
-      "base_r8": 90.0,
+      "base_r8": 180.0,
       "loc_tag": "/Lotus/Language/Upgrades/WeaponSlashDamage",
-      "export_value": 0.01,
+      "export_value": 0.02,
       "invert_sign": false,
       "can_be_buff": true,
       "can_be_curse": true
