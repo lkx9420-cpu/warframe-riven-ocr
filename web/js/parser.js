@@ -258,21 +258,27 @@ export function createParser(statsData, weaponsData) {
     }
 
     const names = statNames(category);
+    const parsedItems = statRows.map(text =>
+      PENDING_CURSE.test(text.trim()) ? null : parseStat(text, names)
+    );
+    const realStats = parsedItems.filter(Boolean);
+    const hasRealNeg = realStats.some(s => !s.positive);
+    const realPosCount = realStats.filter(s => s.positive).length;
     const stats = [];
-    for (const text of statRows) {
+    statRows.forEach((text, idx) => {
       if (PENDING_CURSE.test(text.trim())) {
+        const isPos = hasRealNeg || idx < statRows.length - 1 || realPosCount < 2;
         stats.push({
-          tag: "__pending_curse__",
+          tag: isPos ? "__pending_buff__" : "__pending_curse__",
           value: 0.0,
-          positive: false,
+          positive: isPos,
           raw_text: text,
           placeholder: true,
         });
-      } else {
-        const parsed = parseStat(text, names);
-        if (parsed) stats.push(parsed);
+      } else if (parsedItems[idx]) {
+        stats.push(parsedItems[idx]);
       }
-    }
+    });
 
     return {
       capacity,

@@ -326,10 +326,14 @@ function hasInteriorHole(shape, w, h) {
 }
 
 export function detectPolarity(cardCanvas, capacityLine = null) {
+  if (capacityLine) {
+    const capTxt = String(capacityLine.text || "").trim();
+    if (/^\d{2}\s*[一\-—–_]$/.test(capTxt)) return "naramon";
+  }
   const width = cardCanvas.width;
   const height = cardCanvas.height;
   let left = Math.round(width * 0.827);
-  let right = Math.round(width * 0.923);
+  let right = Math.round(width * 0.95);
   let top = Math.round(height * 0.063);
   let bottom = Math.round(height * 0.15);
 
@@ -345,7 +349,7 @@ export function detectPolarity(cardCanvas, capacityLine = null) {
       ? xMax
       : xMin + 0.60 * (xMax - xMin);
     left = Math.max(0, Math.round(split - width * 0.012));
-    right = Math.min(width, Math.round(split + width * 0.105));
+    right = Math.min(width, Math.round(split + width * 0.12));
   }
 
   if (right <= left || bottom <= top) return "unknown";
@@ -364,7 +368,7 @@ export function detectPolarity(cardCanvas, capacityLine = null) {
     b =>
       b.w >= width * 0.015 &&
       b.w <= width * 0.075 &&
-      b.h >= height * 0.007 &&
+      b.h >= height * 0.004 &&
       b.h <= height * 0.055 &&
       b.x + b.w < rw
   );

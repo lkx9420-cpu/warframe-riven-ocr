@@ -101,3 +101,20 @@ def test_recognize_spliced_riven_card():
     assert (s2["name"], s2["value"], s2["positive"]) == ("火焰伤害", 92, True)
     assert s3["placeholder"] is True and s3["positive"] is False
     assert all(not stat["out_of_range"] for stat in card["stats"])
+
+
+def test_recognize_boar_spliced_positive_placeholder():
+    path = FIXTURES / "boar_card5_spliced.jpg"
+    response = client.post("/api/recognize", files={"file": (path.name, path.read_bytes(), "image/jpeg")})
+    assert response.status_code == 200, response.text
+    card = response.json()
+    assert (card["weapon_zh"], card["weapon_en"], card["category"]) == ("野猪", "Boar", "shotgun")
+    assert (card["polarity"], card["rank"], card["mr"], card["rerolls"]) == ("naramon", 8, 12, 45)
+    assert not card["warnings"]
+    assert len(card["stats"]) == 4
+    s0, s1, s2, s3 = card["stats"]
+    assert (s0["tag"], s0["value"], s0["positive"]) == ("WeaponGasDamageMod", 101.9, True)
+    assert (s1["tag"], s1["value"], s1["positive"]) == ("WeaponCritChanceMod", 108.0, True)
+    assert (s2["tag"], s2["placeholder"], s2["positive"]) == ("__pending_buff__", True, True)
+    assert (s3["tag"], s3["value"], s3["positive"]) == ("WeaponFireIterationsMod", -103.9, False)
+    assert all(not stat["out_of_range"] for stat in card["stats"])

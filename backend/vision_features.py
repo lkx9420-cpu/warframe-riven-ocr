@@ -40,9 +40,13 @@ def resolve_rank(dots, capacity, confidence=1.0):
 
 
 def detect_polarity(card, capacity_line=None):
+    if capacity_line:
+        cap_txt = capacity_line.text.strip()
+        if len(cap_txt) >= 3 and cap_txt[:2].isdigit() and cap_txt[2:].strip() in ("一", "-", "—", "–", "_"):
+            return "naramon"
     image = card.image
     height, width = image.shape[:2]
-    left, right = round(width * .827), round(width * .923)
+    left, right = round(width * .827), round(width * .95)
     top, bottom = round(height * .063), round(height * .15)
     if capacity_line:
         top = max(0, round(capacity_line.y - capacity_line.height * .50))
@@ -50,7 +54,7 @@ def detect_polarity(card, capacity_line=None):
         x_min, x_max = min(p[0] for p in capacity_line.box), max(p[0] for p in capacity_line.box)
         split = x_max if capacity_line.text.strip().isdigit() else x_min + .60 * (x_max - x_min)
         left = max(0, round(split - width * .012))
-        right = min(width, round(split + width * .105))
+        right = min(width, round(split + width * .12))
     roi = image[top:bottom, left:right]
     if not roi.size:
         return "unknown"
@@ -59,7 +63,7 @@ def detect_polarity(card, capacity_line=None):
     count, labels, boxes, _ = cv2.connectedComponentsWithStats(mask)
     candidates = [
         (area, i, x, y, w, h) for i, (x, y, w, h, area) in enumerate(boxes) if i
-        and width * .015 <= w <= width * .075 and height * .007 <= h <= height * .055
+        and width * .015 <= w <= width * .075 and height * .004 <= h <= height * .055
         and x + w < roi.shape[1]
     ]
     if not candidates:

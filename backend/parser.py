@@ -136,12 +136,21 @@ def parse_card(lines: list[OCRLine], width: int, height: int):
         elif stat_rows:
             stat_rows[-1] += " " + text
     names = stat_names(category)
+    parsed_items = [
+        None if PENDING_CURSE.fullmatch(text.strip()) else parse_stat(text, names)
+        for text in stat_rows
+    ]
+    real_stats = [item for item in parsed_items if item is not None]
+    has_real_neg = any(not s.positive for s in real_stats)
+    real_pos_count = sum(1 for s in real_stats if s.positive)
     stats = []
-    for text in stat_rows:
+    for idx, (text, item) in enumerate(zip(stat_rows, parsed_items)):
         if PENDING_CURSE.fullmatch(text.strip()):
-            stats.append(StatInput(tag="__pending_curse__", value=0.0, positive=False, raw_text=text, placeholder=True))
-        elif stat := parse_stat(text, names):
-            stats.append(stat)
+            is_pos = has_real_neg or idx < len(stat_rows) - 1 or real_pos_count < 2
+            tag = "__pending_buff__" if is_pos else "__pending_curse__"
+            stats.append(StatInput(tag=tag, value=0.0, positive=is_pos, raw_text=text, placeholder=True))
+        elif item is not None:
+            stats.append(item)
     return dict(
         capacity=capacity, mr=mr, rerolls=rerolls, riven_name=title, weapon=weapon,
         weapon_zh=weapon.zh if weapon else None, weapon_en=weapon.en if weapon else None,

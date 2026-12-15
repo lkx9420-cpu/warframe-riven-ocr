@@ -40,8 +40,12 @@ function positionLabel(percentile) {
   return "触底";
 }
 
+function isPendingStat(stat) {
+  return !!(stat && (stat.placeholder || stat.tag === "__pending_curse__" || stat.tag === "__pending_buff__"));
+}
+
 function statTheme(stat, pos) {
-  if (stat.placeholder || stat.tag === "__pending_curse__") return "theme-placeholder";
+  if (isPendingStat(stat)) return "theme-placeholder";
   if (!stat.positive) return "theme-pink";
   if (pos === "触顶") return "theme-gold";
   if (stat.delta_pct != null && stat.delta_pct >= 0) return "theme-cyan";
@@ -49,7 +53,7 @@ function statTheme(stat, pos) {
 }
 
 function formatCurrentValue(stat) {
-  if (stat.placeholder || stat.tag === "__pending_curse__") return "待揭示";
+  if (isPendingStat(stat)) return "待揭示";
   if (stat.value == null) return "—";
   if (stat.unit === "faction_multiplier") return "×" + Number(stat.value.toFixed(2));
   const prefix = stat.value > 0 ? "+" : "";
@@ -77,7 +81,9 @@ function updateTagOptions(row, tag) {
   const select = row.querySelector(".tag");
   select.replaceChildren(option(row.dataset.rawText || "请选择词条", ""),
     ...definitions().map(stat => option(stat.zh, stat.tag)));
-  if (tag === "__pending_curse__") {
+  if (tag === "__pending_buff__") {
+    select.add(option("◆ 待定正面词条（拼接预览）", "__pending_buff__"));
+  } else if (tag === "__pending_curse__") {
     select.add(option("◆ 待定负面词条（拼接预览）", "__pending_curse__"));
   } else if (tag && !definitions().some(stat => stat.tag === tag)) {
     const known = Object.values(metadata.stats).flat().find(stat => stat.tag === tag);
@@ -97,7 +103,7 @@ function toggleAdd() { $("add").disabled = !metadata || editRows().length >= 12;
 
 function appendStat(stat = { tag: "", positive: true, value: null }) {
   const row = $("stat-template").content.firstElementChild.cloneNode(true);
-  const isPlaceholder = !!(stat.placeholder || stat.tag === "__pending_curse__");
+  const isPlaceholder = isPendingStat(stat);
   row.dataset.rawText = stat.raw_text || "";
   row.dataset.placeholder = String(isPlaceholder);
   updateTagOptions(row, stat.tag);
@@ -106,7 +112,8 @@ function appendStat(stat = { tag: "", positive: true, value: null }) {
   row.querySelector(".value").placeholder = isPlaceholder ? "待揭示" : "数值";
   row.querySelector(".value").disabled = isPlaceholder;
   row.querySelector(".tag").addEventListener("change", () => {
-    const nowPlaceholder = row.querySelector(".tag").value === "__pending_curse__";
+    const val = row.querySelector(".tag").value;
+    const nowPlaceholder = val === "__pending_curse__" || val === "__pending_buff__";
     row.dataset.placeholder = String(nowPlaceholder);
     row.querySelector(".value").disabled = nowPlaceholder;
     row.querySelector(".value").placeholder = nowPlaceholder ? "待揭示" : "数值";
@@ -165,7 +172,7 @@ function renderAnalysisCard(cardView, extraWarnings = []) {
     container.append(empty);
   } else {
     for (const stat of cardView.stats) {
-      const isPlaceholder = !!(stat.placeholder || stat.tag === "__pending_curse__");
+      const isPlaceholder = isPendingStat(stat);
       const displayPct = stat.percentile == null
         ? 50
         : stat.unit === "faction_multiplier" && !stat.positive ? 100 - stat.percentile : stat.percentile;
@@ -178,7 +185,7 @@ function renderAnalysisCard(cardView, extraWarnings = []) {
       const col1 = document.createElement("div");
       const pill = document.createElement("span");
       pill.className = "col-stat-pill";
-      pill.textContent = isPlaceholder ? "◆ 待定负面" : stat.name || stat.raw_text || "未识别词条";
+      pill.textContent = isPlaceholder ? (stat.positive ? "◆ 待定正面" : "◆ 待定负面") : stat.name || stat.raw_text || "未识别词条";
       col1.append(pill);
 
       const col2 = document.createElement("div");
@@ -218,7 +225,7 @@ function renderAnalysisCard(cardView, extraWarnings = []) {
       } else if (isPlaceholder) {
         const label = document.createElement("div");
         label.className = "range-label";
-        label.textContent = "拼接预览占位（占 1 负词条槽位）";
+        label.textContent = stat.positive ? "拼接预览占位（占 1 正词条槽位）" : "拼接预览占位（占 1 负词条槽位）";
         col3.append(label);
       }
       if (stat.warning) {
@@ -244,8 +251,8 @@ function renderAnalysisCard(cardView, extraWarnings = []) {
     }
   }
 
-  const positives = cardView.stats.filter(s => s.positive).map(s => s.name || s.raw_text).filter(Boolean);
-  const negatives = cardView.stats.filter(s => !s.positive).map(s => (s.placeholder ? "待定负面" : s.name || s.raw_text)).filter(Boolean);
+  const positives = cardView.stats.filter(s => s.positive).map(s => (isPendingStat(s) ? "待定正面" : s.name || s.raw_text)).filter(Boolean);
+  const negatives = cardView.stats.filter(s => !s.positive).map(s => (isPendingStat(s) ? "待定负面" : s.name || s.raw_text)).filter(Boolean);
   const footParts = [];
   if (positives.length) footParts.push(`正向: ${positives.join(" / ")}`);
   if (negatives.length) footParts.push(`负向: ${negatives.join(" / ")}`);
@@ -329,7 +336,7 @@ function exportAnalysisCanvas(cardView) {
 
   cardView.stats.forEach((stat, idx) => {
     const ry = ty + tableHeadH + idx * rowH;
-    const isPlaceholder = !!(stat.placeholder || stat.tag === "__pending_curse__");
+    const isPlaceholder = isPendingStat(stat);
     const pos = isPlaceholder ? "待揭示" : stat.percentile != null ? positionLabel(stat.percentile) : "—";
     const theme = statTheme(stat, pos);
     const colors = {
@@ -345,7 +352,7 @@ function exportAnalysisCanvas(cardView) {
     ctx.fillStyle = theme === "theme-gold" ? "#ffd84d" : "#ede6fa";
     ctx.font = `700 16px ${font}`;
     ctx.textAlign = "center";
-    ctx.fillText(isPlaceholder ? "◆ 待定负面" : stat.name || stat.raw_text || "未识别", cols[0] + 107.5, ry + 43);
+    ctx.fillText(isPlaceholder ? (stat.positive ? "◆ 待定正面" : "◆ 待定负面") : stat.name || stat.raw_text || "未识别", cols[0] + 107.5, ry + 43);
 
     ctx.textAlign = "left";
     ctx.fillStyle = colors.main;
@@ -507,7 +514,7 @@ function renderHistory() {
     const date = document.createElement("small");
     date.textContent = new Date(entry.date).toLocaleString();
     const summary = document.createElement("small");
-    summary.textContent = entry.card.stats.map(s => (s.placeholder ? "待定负面" : [s.name, s.delta_pct != null ? fmtDelta(s.delta_pct) : ""].filter(Boolean).join(" "))).join(" · ");
+    summary.textContent = entry.card.stats.map(s => (isPendingStat(s) ? (s.positive ? "待定正面" : "待定负面") : [s.name, s.delta_pct != null ? fmtDelta(s.delta_pct) : ""].filter(Boolean).join(" "))).join(" · ");
     content.append(title, date, summary);
     open.append(content);
     open.type = "button";

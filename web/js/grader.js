@@ -48,7 +48,7 @@ export function gradeCard(card, statsByTag) {
       value: stat.value,
       positive: !!stat.positive,
       raw_text: stat.raw_text || null,
-      placeholder: !!(stat.placeholder || stat.tag === "__pending_curse__"),
+      placeholder: !!(stat.placeholder || stat.tag === "__pending_curse__" || stat.tag === "__pending_buff__"),
       name: null,
       unit: null,
       effective_val: null,
@@ -65,7 +65,7 @@ export function gradeCard(card, statsByTag) {
     results.push(result);
 
     if (result.placeholder) {
-      result.name = "待定负面词条（拼接预览）";
+      result.name = stat.positive ? "待定正面词条（拼接预览）" : "待定负面词条（拼接预览）";
       continue;
     }
 

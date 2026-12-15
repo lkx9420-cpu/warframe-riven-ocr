@@ -23,9 +23,9 @@ def grade_card(card: GradeRequest) -> GradeResult:
     for stat in card.stats:
         result = StatGrade(**stat.model_dump())
         results.append(result)
-        if stat.placeholder or stat.tag == "__pending_curse__":
+        if stat.placeholder or stat.tag in ("__pending_curse__", "__pending_buff__"):
             result.placeholder = True
-            result.name = "待定负面词条（拼接预览）"
+            result.name = "待定正面词条（拼接预览）" if stat.positive else "待定负面词条（拼接预览）"
             continue
         definition = labels.get(stat.tag)
         if definition is None:
