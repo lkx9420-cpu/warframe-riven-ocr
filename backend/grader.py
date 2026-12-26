@@ -14,8 +14,10 @@ def grade_card(card: GradeRequest) -> GradeResult:
     warnings = []
     positive_count = sum(stat.positive for stat in card.stats)
     combo = COMBINATIONS.get((positive_count, len(card.stats) - positive_count))
-    if card.category is None or card.rank is None:
-        warnings.append("请选择武器大类并确认等级。")
+    if card.category is None:
+        warnings.append("未能自动识别武器大类，请在「修正参数」中选择武器或大类。")
+    if card.rank is None:
+        warnings.append("未能识别紫卡等级，请在「修正参数」中确认等级。")
     if combo is None:
         warnings.append("评级需要 2 或 3 条正面词条，以及至多 1 条负面词条。")
     labels = STATS_BY_TAG.get(card.category, {})

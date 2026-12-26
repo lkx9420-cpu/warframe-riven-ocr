@@ -308,6 +308,12 @@
     "aliases": []
   },
   {
+    "zh": "达博姆",
+    "en": "Dabormu",
+    "category": "melee",
+    "aliases": []
+  },
+  {
     "zh": "达克拉 Prime",
     "en": "Dakra Prime",
     "category": "melee",
@@ -983,6 +989,12 @@
     ]
   },
   {
+    "zh": "阴晴",
+    "en": "Rain & Shine",
+    "category": "melee",
+    "aliases": []
+  },
+  {
     "zh": "绯红·暗黑匕首",
     "en": "Rakta Dark Dagger",
     "category": "melee",
@@ -1422,6 +1434,12 @@
       "Aksomati Prime",
       "轻灵月神双枪 Prime"
     ]
+  },
+  {
+    "zh": "寒怨刺",
+    "en": "Aksondol",
+    "category": "pistol",
+    "aliases": []
   },
   {
     "zh": "史提托双枪",
@@ -2489,6 +2507,12 @@
     "aliases": []
   },
   {
+    "zh": "霜冥差",
+    "en": "Nunchasa",
+    "category": "rifle",
+    "aliases": []
+  },
+  {
     "zh": "食人女魔",
     "en": "Ogris",
     "category": "rifle",
@@ -3044,6 +3068,12 @@
   {
     "zh": "勇气·海克",
     "en": "Vaykor Hek",
+    "category": "shotgun",
+    "aliases": []
+  },
+  {
+    "zh": "万噩",
+    "en": "Vondar",
     "category": "shotgun",
     "aliases": []
   },

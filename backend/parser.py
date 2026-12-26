@@ -28,22 +28,47 @@ WEAPON_NAMES = sorted(
 )
 
 
+OOV_WEAPON_PREFIXES = (
+    (re.compile(r"^冰[淞松]"), "冰凇"),
+    (re.compile(r"^天.?刀"), "天薙刀"),
+    (re.compile(r"^菲德(?!菈)"), "菲德菈"),
+    (re.compile(r"^破损.?杖"), "破损珽杖"),
+    (re.compile(r"^.?首骨妖"), "蝰首骨妖"),
+    (re.compile(r"^双子.?蛇"), "双子蝰蛇"),
+    (re.compile(r"^.?沫者"), "啐沫者"),
+    (re.compile(r"^横.?重炮"), "横痃重炮"),
+)
+
+MELEE_ONLY_TAGS = {
+    tag for tag in (s["tag"] for s in STATS.get("melee", ()))
+    if all(tag not in {s["tag"] for s in STATS.get(cat, ())} for cat in ("rifle", "shotgun", "pistol", "kitgun", "archgun"))
+}
+
+
 def match_weapon(title):
     clean = compact(title)
-    corrected = re.sub(r"^冰[淞松]", "冰凇", clean)
     for name, weapon in WEAPON_NAMES:
-        if corrected.startswith(name):
-            return weapon, 1.0 if corrected == clean else 0.95, len(name)
+        if clean.startswith(name):
+            return weapon, 1.0, len(name)
+    for pattern, canonical in OOV_WEAPON_PREFIXES:
+        m = pattern.match(clean)
+        if m:
+            for name, weapon in WEAPON_NAMES:
+                if name == canonical:
+                    return weapon, 0.95, m.end()
     best = (None, 0.0, 0)
     ambiguous = False
     for name, weapon in WEAPON_NAMES:
-        if len(name) < 3 or len(clean) < len(name):
+        if len(name) < 3:
             continue
-        score = SequenceMatcher(None, name, clean[:len(name)], autojunk=False).ratio()
-        if score >= 0.75 and score > best[1]:
-            best, ambiguous = (weapon, score, len(name)), False
-        elif score == best[1] and weapon != best[0]:
-            ambiguous = True
+        for cand_len in (len(name), len(name) - 1):
+            if cand_len < 2 or len(clean) < cand_len:
+                continue
+            score = SequenceMatcher(None, name, clean[:cand_len], autojunk=False).ratio()
+            if score >= 0.75 and score > best[1]:
+                best, ambiguous = (weapon, score, cand_len), False
+            elif score == best[1] and best[0] is not None and weapon != best[0]:
+                ambiguous = True
     return (None, 0.0, 0) if ambiguous else best
 
 
@@ -151,6 +176,8 @@ def parse_card(lines: list[OCRLine], width: int, height: int):
             stats.append(StatInput(tag=tag, value=0.0, positive=is_pos, raw_text=text, placeholder=True))
         elif item is not None:
             stats.append(item)
+    if category is None and any(s.tag in MELEE_ONLY_TAGS for s in stats):
+        category = "melee"
     return dict(
         capacity=capacity, mr=mr, rerolls=rerolls, riven_name=title, weapon=weapon,
         weapon_zh=weapon.zh if weapon else None, weapon_en=weapon.en if weapon else None,

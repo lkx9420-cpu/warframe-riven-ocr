@@ -150,6 +150,19 @@ def build_weapons(mods, weapons, zh, en):
         key = (compatible[parent], english, chinese)
         families.setdefault(key, set()).update((en[name], zh.get(name, en[name])))
 
+    # Update 44+ new weapons from live ExportWeapons not yet in Sep 2026 ExportUpgrades compatibleItems.
+    EXTRA_WEAPONS = (
+        ("寒怨刺", "Aksondol", "pistol"),
+        ("霜冥差", "Nunchasa", "rifle"),
+        ("达博姆", "Dabormu", "melee"),
+        ("阴晴", "Rain & Shine", "melee"),
+        ("万噩", "Vondar", "shotgun"),
+    )
+    existing_en = {english for _, english, _ in families}
+    for extra_zh, extra_en, extra_cat in EXTRA_WEAPONS:
+        if extra_en not in existing_en:
+            families[(extra_cat, extra_en, extra_zh)] = set()
+
     return [
         {"zh": chinese, "en": english, "category": category,
          "aliases": sorted(aliases - {english, chinese})}

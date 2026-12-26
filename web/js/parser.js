@@ -54,7 +54,25 @@ function similarityRatio(a, b) {
   return (2 * matches) / (a.length + b.length);
 }
 
+const OOV_WEAPON_PREFIXES = [
+  [/^冰[淞松]/, "冰凇"],
+  [/^天.?刀/, "天薙刀"],
+  [/^菲德(?!菈)/, "菲德菈"],
+  [/^破损.?杖/, "破损珽杖"],
+  [/^.?首骨妖/, "蝰首骨妖"],
+  [/^双子.?蛇/, "双子蝰蛇"],
+  [/^.?沫者/, "啐沫者"],
+  [/^横.?重炮/, "横痃重炮"],
+];
+
 export function createParser(statsData, weaponsData) {
+  const gunTags = new Set(
+    ["rifle", "shotgun", "pistol", "kitgun", "archgun"].flatMap(cat => (statsData[cat] || []).map(s => s.tag))
+  );
+  const meleeOnlyTags = new Set(
+    (statsData.melee || []).map(s => s.tag).filter(tag => !gunTags.has(tag))
+  );
+
   const weaponPairs = [];
   for (const weapon of weaponsData) {
     const names = new Set([weapon.zh, weapon.en, ...(weapon.aliases || [])]);
@@ -67,22 +85,31 @@ export function createParser(statsData, weaponsData) {
 
   function matchWeapon(title) {
     const clean = compact(title);
-    const corrected = clean.replace(/^冰[淞松]/, "冰凇");
     for (const [name, weapon] of weaponPairs) {
-      if (corrected.startsWith(name)) {
-        return [weapon, corrected === clean ? 1.0 : 0.95, name.length];
+      if (clean.startsWith(name)) {
+        return [weapon, 1.0, name.length];
+      }
+    }
+    for (const [pattern, canonical] of OOV_WEAPON_PREFIXES) {
+      const m = pattern.exec(clean);
+      if (m) {
+        const hit = weaponPairs.find(([name]) => name === canonical);
+        if (hit) return [hit[1], 0.95, m[0].length];
       }
     }
     let best = [null, 0.0, 0];
     let ambiguous = false;
     for (const [name, weapon] of weaponPairs) {
-      if (name.length < 3 || clean.length < name.length) continue;
-      const score = similarityRatio(name, clean.slice(0, name.length));
-      if (score >= 0.75 && score > best[1]) {
-        best = [weapon, score, name.length];
-        ambiguous = false;
-      } else if (score === best[1] && best[0] && weapon !== best[0]) {
-        ambiguous = true;
+      if (name.length < 3) continue;
+      for (const candLen of [name.length, name.length - 1]) {
+        if (candLen < 2 || clean.length < candLen) continue;
+        const score = similarityRatio(name, clean.slice(0, candLen));
+        if (score >= 0.75 && score > best[1]) {
+          best = [weapon, score, candLen];
+          ambiguous = false;
+        } else if (score === best[1] && best[0] && weapon !== best[0]) {
+          ambiguous = true;
+        }
       }
     }
     return ambiguous ? [null, 0.0, 0] : best;
@@ -279,6 +306,9 @@ export function createParser(statsData, weaponsData) {
         stats.push(parsedItems[idx]);
       }
     });
+    if (category === null && stats.some(s => meleeOnlyTags.has(s.tag))) {
+      category = "melee";
+    }
 
     return {
       capacity,

@@ -32,8 +32,11 @@ export function gradeCard(card, statsByTag) {
   const negativeCount = card.stats.length - positiveCount;
   const combo = COMBINATIONS[`${positiveCount},${negativeCount}`] || null;
 
-  if (card.category == null || card.rank == null) {
-    warnings.push("请选择武器大类并确认等级。");
+  if (card.category == null) {
+    warnings.push("未能自动识别武器大类，请在「修正参数」中选择武器或大类。");
+  }
+  if (card.rank == null) {
+    warnings.push("未能识别紫卡等级，请在「修正参数」中确认等级。");
   }
   if (combo === null) {
     warnings.push("评级需要 2 或 3 条正面词条，以及至多 1 条负面词条。");
